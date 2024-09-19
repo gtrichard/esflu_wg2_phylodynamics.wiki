@@ -1,7 +1,5 @@
 # ESFLU WG2 Training School
 
-***
-
 ## Prior to the start of the Training School:
 
 Make sure you install the following tools and that they are working on the computer you will bring to the training school:
@@ -26,8 +24,6 @@ Make sure you install the following tools and that they are working on the compu
    * Beast: https://beast.community/install_on_unix
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer_v1.7.2.tgz
-
-***
 
 ## Program
 
