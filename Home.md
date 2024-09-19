@@ -31,40 +31,40 @@ Make sure you install the following tools and that they are working on the compu
 
 ## Program
 
-Day 1:
-Morning:
-- Welcome everyone! Short roundtable to know each other a bit better.
-- Phylogenetics principles, theoretical part.
-- Training school dataset presentation.
-- Fasta format: how your sequences are stored and how to encode your metadata in the fasta headers.
+**Day 1:**
+  * Morning:
+    - Welcome everyone! Short roundtable to know each other a bit better.
+    - Phylogenetics principles, theoretical part.
+    - Training school dataset presentation.
+    - Fasta format: how your sequences are stored and how to encode your metadata in the fasta headers.
 
-Afternoon:
-- Sequence alignment using MAFFT webserver.
-- Sequence visualisation and cleaning using AliView.
-- Phylogenetic tree computation using IQTree webserver.
-- Phylogenetic tree visualisation using FigTree.
-- Advantages of ultra fast bootstraps compared to neighbour joining trees.
+  * Afternoon:
+    - Sequence alignment using MAFFT webserver.
+    - Sequence visualisation and cleaning using AliView.
+    - Phylogenetic tree computation using IQTree webserver.
+    - Phylogenetic tree visualisation using FigTree.
+    - Advantages of ultra fast bootstraps compared to neighbour joining trees.
 
-Day 2: 
-Morning:
-- Verifying the temporal signal of your dataset using TempEst.
-- Time-scaled phylogenetic tree computation using TreeTime webserver.
-- Time tree visualisation using FigTree.
+**Day 2:** 
+  * Morning:
+    - Verifying the temporal signal of your dataset using TempEst.
+    - Time-scaled phylogenetic tree computation using TreeTime webserver.
+    - Time tree visualisation using FigTree.
 
-Afternoon:
-- Phylodynamics: theoretical presentation and examples.
-- Model selection XMLs creation using BEAUTi.
-- Phylogenetic tree computation with Beast (mock).
-- Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.
+  * Afternoon:
+    - Phylodynamics: theoretical presentation and examples.
+    - Model selection XMLs creation using BEAUTi.
+    - Phylogenetic tree computation with Beast (mock).
+    - Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.
 
-Day 3:
-Morning:
-- Final run XML creation using BEAUTi (short).
-- Phylogenetic tree computation with Beast (mock).
-- Verification of the Beast output with Tracer (short).
-- MCC Tree generation using TreeAnnotator. 
-- Visualisation of the final tree in FigTree.
+**Day 3:**
+  * Morning:
+    - Final run XML creation using BEAUTi (short).
+    - Phylogenetic tree computation with Beast (mock).
+    - Verification of the Beast output with Tracer (short).
+    - MCC Tree generation using TreeAnnotator. 
+    - Visualisation of the final tree in FigTree.
 
-Afternoon:
-- Visualisation of the spatiotemporal relationships using EvoLaps server.
-- Closing remarks and open discussions about the training.
+  * Afternoon:
+    - Visualisation of the spatiotemporal relationships using EvoLaps server.
+    - Closing remarks and open discussions about the training.
