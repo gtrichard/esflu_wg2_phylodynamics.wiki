@@ -25,7 +25,7 @@ Make sure you install the following tools and that they are working on the compu
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer_v1.7.2.tgz
 
-## Accomodation: 
+## Travel: 
 
 The training will take place at IZLER headquarters located at [Via Antonio Bianchi, 7/9, 25124 Brescia BS, Italie](https://www.google.com/maps/place//data=!4m2!3m1!1s0x4781760a7990b429:0xe0f719002ed20e3e?sa=X&ved=1t:8290&ictx=111)
 
