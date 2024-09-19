@@ -48,6 +48,8 @@ The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and the
     - Phylogenetic tree visualisation using FigTree.
     - Advantages of ultra fast bootstraps compared to neighbour joining trees.
 
+
+
 **Day 2 - 17/10/2024** 
   * Morning:
     - Verifying the temporal signal of your dataset using TempEst.
@@ -59,6 +61,7 @@ The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and the
     - Model selection XMLs creation using BEAUTi.
     - Phylogenetic tree computation with Beast (mock).
     - Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.
+
 
 **Day 3 - 18/10/2024**
   * Morning:
