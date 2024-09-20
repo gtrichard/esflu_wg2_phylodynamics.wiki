@@ -29,7 +29,7 @@ Make sure you install the following tools and that they are working on the compu
 
 The training will take place at IZLER headquarters located at [Via Antonio Bianchi, 7/9, 25124 Brescia BS, Italie](https://www.google.com/maps/place//data=!4m2!3m1!1s0x4781760a7990b429:0xe0f719002ed20e3e?sa=X&ved=1t:8290&ictx=111)
 
-The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia. There's a connection available everywhere hour: https://autostradale.it/?lang=en-GB
+The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia. There's a connection available every hour: https://autostradale.it/?lang=en-GB
 
 
 ## Program
