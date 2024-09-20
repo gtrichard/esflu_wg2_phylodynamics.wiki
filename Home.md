@@ -70,7 +70,9 @@ The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and the
     - Verification of the Beast output with Tracer (short).
     - MCC Tree generation using TreeAnnotator. 
     - Visualisation of the final tree in FigTree.
+    - Bayes Factors: how to verify them and what they tell you about your dataset.
 
   * Afternoon:
     - Visualisation of the spatiotemporal relationships using EvoLaps server.
+    - If time allows: Markov Jumps - how to calculate them using BEAST and how to interpret them.
     - Closing remarks and open discussions about the training.
