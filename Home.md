@@ -37,7 +37,7 @@ The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and the
 **Day 1 - 16/10/2024**
   * Morning:
     - Welcome everyone! Short roundtable to know each other a bit better.
-    - Phylogenetics principles, theoretical part.
+    - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/Viruses-evolution-and-how-to-study-it-using-Phylogenetics)
     - Training school dataset presentation.
     - Fasta format: how your sequences are stored and how to encode your metadata in the fasta headers.
 
