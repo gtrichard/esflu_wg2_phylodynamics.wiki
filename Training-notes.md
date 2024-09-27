@@ -83,6 +83,8 @@ You need to save a file for each parameter you are assessing as part of the mode
 
 Once you have made these files you are ready to start running the analyses in BEAST.
 
+***
+
 
 
 
