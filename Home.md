@@ -34,9 +34,10 @@ The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and the
 
 ## Accommodation
 
-The hotels nearest to the IZSLER headquarters are the following:
-- Novotel Brescia 2: https://all.accor.com/hotel/A0Z4/index.en.shtml
+The hotels nearest to the IZSLER headquarters are the following. The daily allowance should be around 201€ per day, according to COST action 2022 rates:
+- Hotel Paul VI Center: https://booking.paolovi.it/premium/index.html?id_stile=18912&tst_prntz=si&headvar=ok&lingua_int=eng&id_albergo=24842&dc=4912
 - B&B Hotel Brescia: https://www.hotel-bb.com/en/hotel/brescia
+- Novotel Brescia 2: https://all.accor.com/hotel/A0Z4/index.en.shtml
 
 ## Program
 
