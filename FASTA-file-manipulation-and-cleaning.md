@@ -49,15 +49,21 @@ As you can see in AliView, the FASTA file contains the 8 segments composing the 
 
 ## Extraction of FASTA sequences based on header information
 
-7. We will now select sequences within the fasta file based on the header information. Type `_HA` in the top right corner search box of AliView, select it with your mouse and press `Ctrl+C`. Then click on any nucleotide in on any sequence once.
+7. We will now select sequences within the fasta file based on the header information:
 
-8. Click on `Edit > Find sequence names from clipboard` or press `Ctrl+M`. All HA sequences are now selected.
+* Type `_HA` in the top right corner search box of AliView, select it with your mouse and press `Ctrl+C`. Then click on any nucleotide in on any sequence once.
 
-9. Click on `Edit > Copy as fasta` or press `Ctrl+C`. Click on `File > New` or press `Ctrl+N`. A new window opens, click on `Edit > Paste` or press `Ctrl+V`. You now only have HA sequences in this file.
+* Click on `Edit > Find sequence names from clipboard` or press `Ctrl+M`. All HA sequences are now selected.
+
+* Click on `Edit > Copy as fasta` or press `Ctrl+C`. Click on `File > New` or press `Ctrl+N`. A new window opens, click on `Edit > Paste` or press `Ctrl+V`. You now only have HA sequences in this file.
+
+![Select_sequences](https://github.com/user-attachments/assets/c8294d7f-8ac4-4c34-86ef-6961ca038a54)
+
+10. You now only have HA sequences in this file. Click on `File > Save as Fasta` and save the file as `H1avN2_France_2020-2022.HA.fasta`.
 
 ![image](https://github.com/user-attachments/assets/12f36eea-2f11-4b86-85cf-8ec8402377f4)
 
-10. Click on `File > Save as Fasta` and save the file as `H1avN2_France_2020-2022.HA.fasta`.
+## FASTA sequences cleaning
 
 11. As you can see, some sequences contain a lot of `N` characters, it is important to remove these low quality sequences before performing any kind of analysis. To better see these sequences, zoom out (using tips from step 5). Misaligned sequences do not mean that they are of bad quality, focus on the **sequences with lots of `N` in the middle of sequence**.
 
