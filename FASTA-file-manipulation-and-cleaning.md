@@ -73,12 +73,7 @@ As you can see in AliView, the FASTA file contains the 8 segments composing the 
 
 ![image](https://github.com/user-attachments/assets/ad997ac8-46a1-42c7-bfc1-f06de20b0232)
 
-13. Click on `File > Save as Fasta` and save the file as `H1avN2_France_2020-2022.HA.clean.fasta`.
+13. Check that the file is clean by zooming out. Then click on `File > Save as Fasta` and save the file as `H1avN2_France_2020-2022.HA.clean.fasta`.
 
-## Sequence Alignment 
+![image](https://github.com/user-attachments/assets/c8bce3d6-1136-4463-8ceb-c7f161d5673d)
 
-14. AliView is capable of performing sequence alignments with MUSCLE, but it can be long to run for large datasets. It is thus advisable to use MAFFT to align sequences. MAFFT can be run within AliView, but it needs some specific configuration and a command-line version of MAFFT available on your computer. The configuration part is tech-savy and thus not shown here. Instead, open the MAFFT webserver:
-
-https://mafft.cbrc.jp/alignment/server/index.html
-
-15. 
