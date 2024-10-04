@@ -46,11 +46,10 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
     - Welcome everyone! Short roundtable to know each other a bit better.
     - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/Viruses-evolution-and-how-to-study-it-using-Phylogenetics)
     - Training school dataset presentation.
-    - Fasta format: how your sequences are stored and how to encode your metadata in the fasta headers.
+    - Fasta files: format, visualization and manipulation using AliView.
 
   * 13h00 - 18h00:
     - Sequence alignment using MAFFT webserver.
-    - Sequence visualisation and cleaning using AliView.
     - Phylogenetic tree computation using IQTree webserver.
     - Phylogenetic tree visualisation using FigTree.
     - Advantages of ultra fast bootstraps compared to neighbour joining trees.
