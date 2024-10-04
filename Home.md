@@ -41,36 +41,36 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
 
 ## Program
 
-**Day 1 - 16/10/2024**
-  * 9h00 - 12h00:
+**Day 1 - Wednesday 16/10/2024**
+  * 9h00 - 13h00:
     - Welcome everyone! Short roundtable to know each other a bit better.
     - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/Viruses-evolution-and-how-to-study-it-using-Phylogenetics)
     - Training school dataset presentation.
     - Fasta files: format, visualization and manipulation using AliView.
 
-  * 13h00 - 18h00:
+  * 14h00 - 18h00:
     - Sequence alignment using MAFFT webserver.
     - Phylogenetic tree computation using IQTree webserver.
     - Phylogenetic tree visualisation using FigTree.
     - Advantages of ultra fast bootstraps compared to neighbour joining trees.
 
+  * Convivial evening in Brescia (details on site, possibly moved to the 17/10).
 
-
-**Day 2 - 17/10/2024** 
-  * 9h00 - 12h00:
+**Day 2 - Thursday 17/10/2024** 
+  * 9h00 - 13h00:
     - Verifying the temporal signal of your dataset using TempEst.
     - Time-scaled phylogenetic tree computation using TreeTime webserver.
     - Time tree visualisation using FigTree.
 
-  * 13h00 - 18h00:
+  * 14h00 - 18h00:
     - Phylodynamics: theoretical presentation and examples.
     - Model selection XMLs creation using BEAUTi.
     - Phylogenetic tree computation with Beast (mock).
     - Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.
 
 
-**Day 3 - 18/10/2024**
-  * 9h00 - 12h00:
+**Day 3 - Friday 18/10/2024**
+  * 9h00 - 13h00:
     - Final run XML creation using BEAUTi (short).
     - Phylogenetic tree computation with Beast (mock).
     - Verification of the Beast output with Tracer (short).
@@ -78,7 +78,7 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
     - Visualisation of the final tree in FigTree.
     - Bayes Factors: how to verify them and what they tell you about your dataset.
 
-  * 13h00 - 16h00:
+  * 14h00 - 16h00:
     - Visualisation of the spatiotemporal relationships using EvoLaps server.
     - If time allows: Markov Jumps - how to calculate them using BEAST and how to interpret them.
     - Closing remarks and open discussions about the training.
