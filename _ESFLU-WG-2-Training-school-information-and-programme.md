@@ -1,5 +1,3 @@
-# ESFLU WG2 Training School
-
 ## Prior to the start of the Training School:
 
 Make sure you install the following tools and that they are working on the computer you will bring to the training school:
