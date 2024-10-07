@@ -17,11 +17,11 @@ From the IQTREE FAQ:
 
 ![image](https://github.com/user-attachments/assets/a5a316fb-8523-4720-9478-69d2aafca315)
 
-The first part of the run is an automatic model selection.
-
-![image](https://github.com/user-attachments/assets/df01494a-bc11-4d5a-a924-b0d6cd85c381)
+The first part of the run is an automatic model selection. The best fitting model selected is displayed at the end of the section.
 
 ![image](https://github.com/user-attachments/assets/64d21647-a0c2-4562-a7e1-1ff4f7cf6daf)
+
+IQ-TREE then tests different candidate trees and performs the bootstraps as well as the SH-aLRT branches test.
 
 ![image](https://github.com/user-attachments/assets/5dbbe5da-845f-49c6-b70a-ac824c3bdbf0)
 
@@ -43,7 +43,7 @@ The first part of the run is an automatic model selection.
 
 ![figtreeopen](https://github.com/user-attachments/assets/c0ef32b9-144e-48fe-9e97-2e747f736985)
 
-6. Change the nodes label to display the SH-aLRT / UFBoot branch support.
+6. Change the nodes label to display the SH-aLRT / UFBoot branch support. Keep in mind that the first sequence is used as the root, and this can be issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root. This is done automatically in the next step with TreeTime.
 
 ![figtreelabels](https://github.com/user-attachments/assets/c41c68e3-d37c-49c8-8bd3-978eb2f4ff6a)
 
