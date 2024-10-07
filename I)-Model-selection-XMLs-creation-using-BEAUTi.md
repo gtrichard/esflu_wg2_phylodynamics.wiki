@@ -53,19 +53,19 @@ If you are not using influenza A data, then the substitution model should be ass
 
 ![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/444b433a-5cd6-40f0-a670-4ba9ab3efd71)
 
-11. Click on the **MCMC** tab. Here we can set the length of the analysis or **chain** and how often we want to sample or **log** the outputs.  Set the **Length of chain:** to **50,000,000** and **Log parameters every:** to **20,000**. Select the **Add .txt suffix** option as well. It is good practice to include the clock and tree prior variables in the **File name stem** so that it is easy to keep track of the different files. This analysis has used the strict clock (or sc) with a constant size (or cs) tree prior, so we have included **_sc_cs** in the file name stem.
+11. Click on the **MCMC** tab. Here we can set the length of the analysis or **chain** and how often we want to sample or **log** the outputs.  Set the **Length of chain:** to **50,000,000** and **Log parameters every:** to **20,000**. It is good practice to include the site model, clock model, tree prior and the length of the chain in the **File name stem** so that it is easy to keep track of the different files. This analysis has used the srd06 site model (srd06), with a strict clock (or sc), a constant size (or cs) tree prior, and 50,000,000 (50m) chains, so we have included **srd06_sc_cs_50m** in the file name stem. Select the **Add .txt suffix** option as well.
 
-![BEAUTi_MCMC_Tab](https://github.com/user-attachments/assets/c9f42707-3afa-49a0-8334-0c2ca371ccf4)
+![BEAUTi_MCMC_Tab_1](https://github.com/user-attachments/assets/88419619-3bf0-42a7-b14d-7bafcdb1b33e)
 
 **NOTE:** The length of the chain needs to be long enough for the variables within the analysis to converge (we will cover this later in the training) but the longer the length of the chain the longer the analysis will take to run so a compromise needs to be made. As a first assessment 50,000,000 million chains will be sufficient and can be adjusted as needed. Also, regarding the sampling of the analysis, sampling too much will create unnecesssarily large log files which it will be difficult to evaluate later on, whilst sampling too little may mean the analysis does not complete. As a general rule, you want at least 10,000 trees at the end, therefore if you are running 50,000,000 chains you should log every 5,000 chains (we've increased this to 20,000 here for illustrative purposes).
 
 12. In the **MCMC** tab you can also setup the **Marginal likelihood estimation (MLE)** testing, which is required to compare the different models (e.g., different clock models or tree priors) that you are assessing as part of the model testing. To set this up, click on the **Marginal likelihood estimation (MLE):** drop-down and select **path sampling/stepping-stone sampling** option. Then click the **Settings** button.
 
-![BEAUTi_MCMC_MLE](https://github.com/user-attachments/assets/e9aeae58-b8c9-4692-af09-622e03da4109)
+![BEAUTi_MCMC_Tab_2](https://github.com/user-attachments/assets/a9946fc7-99d3-4168-b6d3-f6511d17dfa6)
 
 13. Set the **Number of path steps:** to **50**, and **Log likelihood every:** to **500**. Leave the **Length of chains:** as **1,000,000**. Click **OK** to return to the **MCMC** tab.
 
-![BEAUTi_MCMC_MLE2](https://github.com/user-attachments/assets/7b4b0a82-6993-4285-8675-77c095a4a49c)
+![BEAUTi_MLE_Tab_3](https://github.com/user-attachments/assets/012a1383-1043-4812-8857-c5106fd1b1c0)
 
 14. [Optional] If you want to perform discrete trait analyses there are additional parameters to test. Firstly, we need to import 
 
