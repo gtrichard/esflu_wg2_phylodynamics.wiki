@@ -67,6 +67,6 @@ IQ-TREE then tests different candidate trees and performs the ultrafast bootstra
 
 ***
 
-8. Keep in mind that IQ-TREE uses the first sequence in the FASTA file as the tree root, and this can be issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root. This is done automatically in the next step with TreeTime. However in FigTree you can reroot the tree using any sequence.
+8. Keep in mind that IQ-TREE uses the first sequence in the FASTA file as the tree root, and this can be an issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root, but for the presented dataset, the sequences dates have not been given yet. This is done automatically in the next step with TreeTime. However in FigTree you can reroot the tree by selecting a given node and clicking "Reroot".
 
 ![rooting](https://github.com/user-attachments/assets/af0630e2-bf14-425b-9a65-6cf878fc9621)
