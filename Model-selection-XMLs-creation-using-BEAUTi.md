@@ -1,5 +1,3 @@
-## Model selection XMLs creation using BEAUTi
-
 In this part, we will use BEAUTi to make XML files that will be run in BEAST to select the appropriate models based on the dataset.
 
 1. Open BEAUti.
