@@ -18,7 +18,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 5. At first, the **Date**,  **Uncertainty** and **Height** columns will contain **0.0** for each value. The headers for these sequences contain the date. These can be read using the **Parse Dates** button, which will open a window.
 
-![BEAUTi_Tips_Tab_3](https://github.com/user-attachments/assets/484aa6ec-96b8-4f7a-b73f-3b2839e57dd2)
+![BEAUTi_Tips_Tab_3](https://github.com/user-attachments/assets/30ff3f4d-91c1-45b1-aeac-8d7fc795c372)
 
 6. The dates in the headers are in decimal format after the last underscore (e.g., A/sw/France/79-210235-4/2021_NE_79_2021.03888888889). To read these dates, change the **Order** drop-down to **last**, and the **Prefix** to **_**. Then, click the **Parse as a number** button, click the **Add the following value to each"** button and change the value to **0**.
 
