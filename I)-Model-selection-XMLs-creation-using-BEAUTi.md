@@ -38,8 +38,10 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 * Site Heterogeneity Model: Gamma
 * Number of Gamma Categories: 4
 * Partition into codon positions: 2 partitions: positions (1+2),3
+* Unlink substitution rate parameters across codon positions
+* Unlink rate heterogeneity model across codon positions
 
-![BEAUTi_Sites_Tab_SRD06](https://github.com/user-attachments/assets/23bc4646-551c-497c-9a1e-fd3391046d48)
+![BEAUTi_Sites_Tab_SRD06](https://github.com/user-attachments/assets/b129e81b-6cfa-46fe-ae8d-70f8c29a4be4)
 
 If you are not using influenza A data, then the substitution model should be assessed but can be inferred using other tools e.g., IQ-Tree or JModelTest.
 
