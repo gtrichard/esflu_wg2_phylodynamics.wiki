@@ -1,8 +1,8 @@
 ## Launching IQ-TREE
 
-1. There are several tools able to compute Maximum-likelihood (ML) phylogenies. One issue with ML phylogenies is that they can be long to run compared to Neighbour-joining (NJ) phylogenies which are faster but often less accurate. IQTREE mixes the best of both worlds thanks to ultrafast bootstrapping (UFBoot) allowing fast ML phylogenies computations, notably by measuring the phylogenies likeliness to cut superfluous bootstraps (for instance computing 250 bootstraps instead of 1000).
+1. There are several tools able to compute Maximum-likelihood (ML) phylogenies. One issue with ML phylogenies is that they can be long to run compared to Neighbour-joining (NJ) phylogenies which are faster but often less accurate. IQ-TREE mixes the best of both worlds thanks to ultrafast bootstrapping (UFBoot) allowing fast ML phylogenies computations, notably by measuring the phylogenies likeliness to cut superfluous bootstraps (for instance computing 250 bootstraps instead of 1000).
 
-From the IQTREE FAQ:
+From the IQ-TREE FAQ:
 
 `The ultrafast bootstrap (UFBoot) feature (-bb option) was published in ([Minh et al., 2013](https://doi.org/10.1093/molbev/mst024)). One conclusions from the analysis of many gene trees is that UFBoot support values are more unbiased: 95% support correspond roughly to a probability of 95% that a clade is true. So this has a different meaning than the normal (more conservative) bootstrap supports. For UFBoot, you should only start to rely on a branch if its support is >= 95%. Thus, the interpretations are different and you should not compare BS% with UFBoot% directly.`
 
@@ -12,7 +12,7 @@ From the IQTREE FAQ:
 ***
 
 
-2. Visit the IQTREE webserver here: http://iqtree.cibiv.univie.ac.at/ . Click on "Browse" and select the `H1avN2_France_2020-2022.HA.clean.mafft` file. In "Sequence Type" select "DNA". In "Model Selection" tick the "Yes [+R]" for Free rate heterogeneity. It will test more nucleotide substitution models, which can slow down the IQ-TREE run for large datasets. Verify that the ultrafast bootstrap option is activated, as well as the SH-aLRT branch test and click on "Submit Job".
+2. Visit the IQ-TREE webserver here: http://iqtree.cibiv.univie.ac.at/ . Click on "Browse" and select the `H1avN2_France_2020-2022.HA.clean.mafft` file. In "Sequence Type" select "DNA". In "Model Selection" tick the "Yes [+R]" for Free rate heterogeneity. It will test more nucleotide substitution models, which can slow down the IQ-TREE run for large datasets. Verify that the ultrafast bootstrap option is activated, as well as the SH-aLRT branch test and click on "Submit Job".
 
 ![iqtree](https://github.com/user-attachments/assets/4f815c3d-6129-4db9-9f39-bd5510d755d3)
 
@@ -42,8 +42,8 @@ IQ-TREE then tests different candidate trees and performs the ultrafast bootstra
 
 5. Extract the zip. Multiple files are visible: 
 
-- .iqtree: IQTREE results.
-- .log: IQTREE log file (to verify if there were any errors during the run).
+- .iqtree: IQ-TREE results.
+- .log: IQ-TREE log file (to verify if there were any errors during the run).
 - .treefile: maximul-likelihood tree file computed after ultrafast bootstrap, contains the SH-aLRT support (%) (/ aBayes support, not shown here because we did not select the option) / UFBoot branch support. 
 - .contree: same as treefile but only contains UFBoot branch support.
 
@@ -53,7 +53,7 @@ IQ-TREE then tests different candidate trees and performs the ultrafast bootstra
 
 ***
 
-6. Open FigTree (if the `.exe` doesn't work, simply open the `lib/figtree.jar` file). Click on File > Open > select the IQTREE .treefile.
+6. Open FigTree (if the `.exe` doesn't work, simply open the `lib/figtree.jar` file). Click on File > Open > select the IQ-TREE .treefile.
 
 ![figtreeopen](https://github.com/user-attachments/assets/c0ef32b9-144e-48fe-9e97-2e747f736985)
 
