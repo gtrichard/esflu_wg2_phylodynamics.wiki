@@ -33,14 +33,17 @@ The first part of the run is an automatic model selection.
 
 - .iqtree: IQTREE results.
 - .log: IQTREE log file (to verify if there were any errors during the run).
-- .treefile: maximul-likelihood tree file computed after ultrafast bootstrap.
-- .contree: 
+- .treefile: maximul-likelihood tree file computed after ultrafast bootstrap, contains the SH-aLRT support (%) (/ aBayes support, not shown here because we did not select the option) / UFBoot branch support. 
+- .contree: same as treefile but only contains UFBoot branch support.
 
 ![image](https://github.com/user-attachments/assets/3414dd7c-5f2a-4874-8f9c-da5878896755)
 
 
-5. Open FigTree.  Open the .treefile.
+5. Open FigTree (if the `.exe` doesn't work, simply open the `lib/figtree.jar` file). Click on File > Open > select the IQTREE .treefile.
 
-![image](https://github.com/user-attachments/assets/1a83ea7d-c577-4cb3-9a7e-9f3df3f64115)
+![figtreeopen](https://github.com/user-attachments/assets/c0ef32b9-144e-48fe-9e97-2e747f736985)
 
-.
+6. Change the nodes label to display the SH-aLRT / UFBoot branch support.
+
+![figtreelabels](https://github.com/user-attachments/assets/c41c68e3-d37c-49c8-8bd3-978eb2f4ff6a)
+
