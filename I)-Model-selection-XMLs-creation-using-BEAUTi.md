@@ -47,7 +47,7 @@ If you are not using influenza A data, then the substitution model should be ass
 
 9. Click the **Clocks** tab. Here we can specify what clock model we want to use. Using the correct clock model for your dataset is crucial in ensuring the analyses are accurate. As such, this is one of the variables we will test as part of the model selection. We will compare the **Strict clock** and the **Uncorrelated relaxed clock with Lognormal distribution** models.
 
-![BEAUTi_Clocks_Tab](https://github.com/user-attachments/assets/90010d8e-9005-4114-a311-549de5a9fd95)
+![BEAUTi_Clocks_Tab](https://github.com/user-attachments/assets/eff6fc6b-1d9d-4923-8090-25ae8e7784c2)
 
 10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assume that the population size (or the number of sequences) remained constant throughout the time period which the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
 
