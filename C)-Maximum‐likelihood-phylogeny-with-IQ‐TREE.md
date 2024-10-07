@@ -12,7 +12,7 @@ From the IQTREE FAQ:
 ***
 
 
-2. Visit the IQTREE webserver here: http://iqtree.cibiv.univie.ac.at/ . Click on "Browse" and select the `H1avN2_France_2020-2022.HA.clean.mafft` file. Verify that the ultrafast bootstrap option is activated, as well as the SH-aLRT branch test and click on "Submit Job".
+2. Visit the IQTREE webserver here: http://iqtree.cibiv.univie.ac.at/ . Click on "Browse" and select the `H1avN2_France_2020-2022.HA.clean.mafft` file. In "Sequence Type" select "DNA". In "Model Selection" tick the "Yes [+R]" for Free rate heterogeneity. It will test more nucleotide substitution models, which can slow down the IQ-TREE run for large datasets. Verify that the ultrafast bootstrap option is activated, as well as the SH-aLRT branch test and click on "Submit Job".
 
 ![iqtree](https://github.com/user-attachments/assets/4f815c3d-6129-4db9-9f39-bd5510d755d3)
 
@@ -20,7 +20,7 @@ From the IQTREE FAQ:
 
 ***
 
-3. The IQ-TREE run is now launched and you can follow the run progression by refreshing the web page. The "Run log" window gives you information regarding the run progress:
+3. The IQ-TREE run is now launched and will construct a Maximum-likelihood phylogeny based on 1000 ultrafast bootstraps. You can follow the run progression by refreshing the web page. The "Run log" window gives you information regarding the run progress:
 
 ![image](https://github.com/user-attachments/assets/a5a316fb-8523-4720-9478-69d2aafca315)
 
