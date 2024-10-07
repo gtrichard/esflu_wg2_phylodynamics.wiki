@@ -67,6 +67,8 @@ If you are not using influenza A data, then the substitution model should be ass
 
 ![BEAUTi_MCMC_MLE2](https://github.com/user-attachments/assets/7b4b0a82-6993-4285-8675-77c095a4a49c)
 
+14. [Optional] If you want to perform discrete trait analyses there are additional parameters to test. Firstly, we need to import 
+
 14. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
 
 ![BEAUTi_MCMC_UnchangedPriors](https://github.com/user-attachments/assets/ecb364ab-5fc6-41eb-9e13-5c29b912c1e7)
