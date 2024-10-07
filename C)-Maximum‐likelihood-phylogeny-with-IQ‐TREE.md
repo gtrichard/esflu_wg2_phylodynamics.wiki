@@ -24,7 +24,15 @@ From the IQ-TREE FAQ:
 
 ![image](https://github.com/user-attachments/assets/a5a316fb-8523-4720-9478-69d2aafca315)
 
-The first part of the run is an automatic model selection. The best fitting model selected is displayed at the end of the section.
+The first part of the log concerns a composition chi-square test for every sequence in the alignment. The purpose is to test for homogeneity of character composition (e.g., nucleotide for DNA, amino-acid for protein sequences). A sequence is denoted failed if its character composition significantly deviates from the average composition of the alignment. Such sequences must be checked manually as they can be prone to contain errors. In our case, all the sequences pass the test.
+
+![image](https://github.com/user-attachments/assets/a891d480-45fc-4df5-bfe5-0366ad17fc23)
+
+Identical sequences are then indicated. Depending on the kind of analyses you want to do, this is something that you need to consider: keep them or remove them? Here we choose to keep them as they can hold important information (different farms in different regions sampled at a different time but with the same viral sequence).
+
+![image](https://github.com/user-attachments/assets/f1d8d53a-1aba-44a0-9f53-87cfd6df1e2c)
+
+The next part of the run concerns an automatic nucleotide substitution model selection. The best fitting model selected is displayed at the end of the section. Keep in mind that the model choice can be stochastic and not every run will select the same model.
 
 ![image](https://github.com/user-attachments/assets/64d21647-a0c2-4562-a7e1-1ff4f7cf6daf)
 
@@ -67,6 +75,6 @@ IQ-TREE then tests different candidate trees and performs the ultrafast bootstra
 
 ***
 
-8. Keep in mind that IQ-TREE uses the first sequence in the FASTA file as the tree root, and this can be an issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root, but for the presented dataset, the sequences dates have not been given yet. This is done automatically in the next step with TreeTime. However in FigTree you can reroot the tree by selecting a given node and clicking "Reroot".
+8. Keep in mind that IQ-TREE uses the first sequence in the FASTA file as the tree root, and this can be an issue. Here the root does not seem to be the most appropriate. It is usually advisable to use the oldest sequence as your root, but for the presented dataset the sequences dates have not been given. However in FigTree you can reroot the tree by selecting a given node and clicking "Reroot". Note that when computing time-scaled tree with TreeTime, the root selection is done automatically and you can thus use the same branch as TreeTime to reroot your genetic distance tree (both kind of trees hold complementary information).
 
 ![rooting](https://github.com/user-attachments/assets/af0630e2-bf14-425b-9a65-6cf878fc9621)
