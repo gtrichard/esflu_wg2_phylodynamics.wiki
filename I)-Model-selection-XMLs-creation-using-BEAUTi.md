@@ -51,11 +51,11 @@ If you are not using influenza A data, then the substitution model should be ass
 
 10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assume that the population size (or the number of sequences) remained constant throughout the time period which the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
 
-![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/b0acce5a-4d1e-445a-9d1b-65a411767d6a)
+![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/444b433a-5cd6-40f0-a670-4ba9ab3efd71)
 
 11. Click on the **MCMC** tab. Here we can set the length of the analysis or **chain** and how often we want to sample or **log** the outputs.  Set the **Length of chain:** to **50,000,000** and **Log parameters every:** to **20,000**. Select the **Add .txt suffix** option as well. It is good practice to include the clock and tree prior variables in the **File name stem** so that it is easy to keep track of the different files. This analysis has used the strict clock (or sc) with a constant size (or cs) tree prior, so we have included **_sc_cs** in the file name stem.
 
-![BEAUTi_MCMC_Tab](https://github.com/user-attachments/assets/7dc98861-e8ea-4a90-b45b-c816f72bfc65)
+![BEAUTi_MCMC_Tab](https://github.com/user-attachments/assets/c9f42707-3afa-49a0-8334-0c2ca371ccf4)
 
 **NOTE:** The length of the chain needs to be long enough for the variables within the analysis to converge (we will cover this later in the training) but the longer the length of the chain the longer the analysis will take to run so a compromise needs to be made. As a first assessment 50,000,000 million chains will be sufficient and can be adjusted as needed. Also, regarding the sampling of the analysis, sampling too much will create unnecesssarily large log files which it will be difficult to evaluate later on, whilst sampling too little may mean the analysis does not complete. As a general rule, you want at least 10,000 trees at the end, therefore if you are running 50,000,000 chains you should log every 5,000 chains (we've increased this to 20,000 here for illustrative purposes).
 
