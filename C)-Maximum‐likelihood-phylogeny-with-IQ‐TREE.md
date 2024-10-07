@@ -43,7 +43,10 @@ IQ-TREE then tests different candidate trees and performs the bootstraps as well
 
 ![figtreeopen](https://github.com/user-attachments/assets/c0ef32b9-144e-48fe-9e97-2e747f736985)
 
-6. Change the nodes label to display the SH-aLRT / UFBoot branch support. Keep in mind that the first sequence is used as the root, and this can be issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root. This is done automatically in the next step with TreeTime.
+6. Change the nodes label to display the SH-aLRT / UFBoot branch support.
 
 ![figtreelabels](https://github.com/user-attachments/assets/c41c68e3-d37c-49c8-8bd3-978eb2f4ff6a)
 
+7. Keep in mind that IQ-TREE uses the first sequence in the FASTA file as the tree root, and this can be issue. Here the root doesn't seem to be the best sequence. It is usually advisable to use the oldest sequence as your root. This is done automatically in the next step with TreeTime. However in FigTree you can reroot the tree using any sequence.
+
+![rooting](https://github.com/user-attachments/assets/af0630e2-bf14-425b-9a65-6cf878fc9621)
