@@ -49,7 +49,7 @@ If you are not using influenza A data, then the substitution model should be ass
 
 ![BEAUTi_Clocks_Tab](https://github.com/user-attachments/assets/eff6fc6b-1d9d-4923-8090-25ae8e7784c2)
 
-10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assume that the population size (or the number of sequences) remained constant throughout the time period which the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
+10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assumes that the population size (or the number of sequences) remained constant throughout the time period that the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
 
 ![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/444b433a-5cd6-40f0-a670-4ba9ab3efd71)
 
@@ -59,13 +59,13 @@ If you are not using influenza A data, then the substitution model should be ass
 
 **NOTE:** The length of the chain needs to be long enough for the variables within the analysis to converge (we will cover this later in the training) but the longer the length of the chain the longer the analysis will take to run so a compromise needs to be made. As a first assessment 50,000,000 million chains will be sufficient and can be adjusted as needed. Also, regarding the sampling of the analysis, sampling too much will create unnecesssarily large log files which it will be difficult to evaluate later on, whilst sampling too little may mean the analysis does not complete. As a general rule, you want at least 10,000 trees at the end, therefore if you are running 50,000,000 chains you should log every 5,000 chains (we've increased this to 20,000 here for illustrative purposes).
 
-12. In the **MCMC** tab you can also setup the **Marginal likelihood estimation (MLE)** testing, which is required to compare the different models (e.g., different clock models or tree priors) that you are assessing as part of the model testing. To set this up, click on the **Marginal likelihood estimation (MLE):** drop-down and select **path sampling/stepping-stone sampling** option.
+12. In the **MCMC** tab you can also setup the **Marginal likelihood estimation (MLE)** testing, which is required to compare the different models (e.g., different clock models or tree priors) that you are assessing as part of the model testing. To set this up, click on the **Marginal likelihood estimation (MLE):** drop-down and select **path sampling/stepping-stone sampling** option. Then click the **Settings** button.
 
-![BEAUTi_MCMC_MLE](https://github.com/user-attachments/assets/76ec4880-08bf-4dfa-b60f-ff9fbfeb735e)
+![BEAUTi_MCMC_MLE](https://github.com/user-attachments/assets/e9aeae58-b8c9-4692-af09-622e03da4109)
 
-13. Now, click the **Settings** button and set the **Number of path steps:** to **50**, and **Log likelihood every:** to **500**. Leave the **Length of chains:** as **1,000,000**. Click **OK** to return to the **MCMC** tab.
+13. Set the **Number of path steps:** to **50**, and **Log likelihood every:** to **500**. Leave the **Length of chains:** as **1,000,000**. Click **OK** to return to the **MCMC** tab.
 
-![BEAUTi_MCMC_MLE2](https://github.com/user-attachments/assets/ef5860e0-e6af-4d4c-8f79-c65f44511198)
+![BEAUTi_MCMC_MLE2](https://github.com/user-attachments/assets/7b4b0a82-6993-4285-8675-77c095a4a49c)
 
 14. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
 
