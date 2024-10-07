@@ -14,7 +14,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 4. Initially, this tab will be greyed out. Click the button **Use tip dates** and then you will be able to interact with this tab. 
 
-![BEAUTi_Tips_Tab_2](https://github.com/user-attachments/assets/4462dea4-e28e-449c-bb2d-aa706ab44f4b)
+![BEAUTi_Tips_Tab_2](https://github.com/user-attachments/assets/1db68f1f-0ae9-481b-921e-a0db1a5a13b2)
 
 5. At first, the **Date**,  **Uncertainty** and **Height** columns will contain **0.0** for each value. The headers for these sequences contain the date. These can be read using the **Parse Dates** button, which will open a window.
 
