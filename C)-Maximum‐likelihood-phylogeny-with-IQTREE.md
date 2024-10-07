@@ -1,0 +1,46 @@
+## IQTREE
+
+1. There are several tools able to compute Maximum-likelihood (ML) phylogenies. One issue with ML phylogenies is that they can be long to run compared to Neighbour-joining (NJ) phylogenies which are faster but often less accurate. IQTREE mixes the best of both worlds thanks to ultrafast bootstrapping (UFBoot) allowing fast ML phylogenies computations, notably by measuring the phylogenies likeliness to cut superfluous bootstraps (for instance computing 250 bootstraps instead of 1000).
+
+From the IQTREE FAQ:
+
+`The ultrafast bootstrap (UFBoot) feature (-bb option) was published in ([Minh et al., 2013](https://doi.org/10.1093/molbev/mst024)). One conclusions from the analysis of many gene trees is that UFBoot support values are more unbiased: 95% support correspond roughly to a probability of 95% that a clade is true. So this has a different meaning than the normal (more conservative) bootstrap supports. For UFBoot, you should only start to rely on a branch if its support is >= 95%. Thus, the interpretations are different and you should not compare BS% with UFBoot% directly.`
+
+`Moreover, it is recommended to also perform the SH-aLRT test ([Guindon et al., 2010](https://doi.org/10.1093/sysbio/syq010)), e.g., by adding -alrt 1000 into the IQ-TREE command line. Each branch will then be assigned with SH-aLRT and UFBoot supports. One would be more confident if a clade has its SH-aLRT >= 80% and UFboot >= 95%.`
+
+2. Visit the IQTREE webserver here: http://iqtree.cibiv.univie.ac.at/ . Click on "Browse" and select the `H1avN2_France_2020-2022.HA.clean.mafft` file. Verify that the ultrafast bootstrap option is activated, as well as the SH-aLRT branch test and click on "Submit Job".
+
+![iqtree](https://github.com/user-attachments/assets/4f815c3d-6129-4db9-9f39-bd5510d755d3)
+
+
+3. The IQTREE run is now launched and you can follow it's progression by refreshing the web page. The "Run log" window gives you information regarding the run progress.
+
+![image](https://github.com/user-attachments/assets/a5a316fb-8523-4720-9478-69d2aafca315)
+
+The first part of the run is an automatic model selection.
+
+![image](https://github.com/user-attachments/assets/df01494a-bc11-4d5a-a924-b0d6cd85c381)
+
+![image](https://github.com/user-attachments/assets/64d21647-a0c2-4562-a7e1-1ff4f7cf6daf)
+
+![image](https://github.com/user-attachments/assets/5dbbe5da-845f-49c6-b70a-ac824c3bdbf0)
+
+3. Refresh the page. When the job status is on "Success" click on "Download selected jobs".
+
+![image](https://github.com/user-attachments/assets/deebae62-c261-413b-8791-49bcf472f2b0)
+
+4. Extract the zip. Multiple files are visible: 
+
+- .iqtree: IQTREE results.
+- .log: IQTREE log file (to verify if there were any errors during the run).
+- .treefile: maximul-likelihood tree file computed after ultrafast bootstrap.
+- .contree: 
+
+![image](https://github.com/user-attachments/assets/3414dd7c-5f2a-4874-8f9c-da5878896755)
+
+
+5. Open FigTree.  Open the .treefile.
+
+![image](https://github.com/user-attachments/assets/1a83ea7d-c577-4cb3-9a7e-9f3df3f64115)
+
+.
