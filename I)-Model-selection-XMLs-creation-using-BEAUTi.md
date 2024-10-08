@@ -67,7 +67,7 @@ If you are not using influenza A data, then the substitution model should be ass
 
 ![BEAUTi_MLE_Tab_3](https://github.com/user-attachments/assets/012a1383-1043-4812-8857-c5106fd1b1c0)
 
-14. [Optional] If you want to perform discrete trait analyses there are additional parameters to test. Firstly, we need to import 
+14. _[Optional]_ If you want to perform **discrete trait analyses** there are additional parameters to test. Firstly, we need to import the traits that we want to analyse. Click on the **Traits** tab. This is where we can set add the associated metadata for the trait we want to analyse. The trait can be **any discrete factor (e.g., country, region, host, taxonomic order)**, but analysis of continuous traits (e.g., longitude and latitude) requires a different setup 
 
 14. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
 
