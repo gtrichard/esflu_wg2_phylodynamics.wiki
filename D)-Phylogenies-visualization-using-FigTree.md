@@ -15,3 +15,7 @@
 5. ...
 
 6. ...
+
+## Exporting the tree as PDF
+
+7.
