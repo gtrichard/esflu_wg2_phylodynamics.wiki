@@ -1,14 +1,24 @@
-## TempEst
-This part uses TempEst, if you do not have TempEst installed, be sure to install it using the following links:
-- Windows: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=2
-- Mac: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=1
-- Linux: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
+# Background concerning time-scaled phylogenies
 
 ## Time scaled phylogenies
+
+This text is based on the TempEst article: https://academic.oup.com/ve/article/2/1/vew007/1753488
 
 Gene sequences are denoted ‘heterochronous’ (or measurably evolving) if they have been obtained from natural populations at evolutionarily distinct points in time. In this context, two sampling times are ‘evolutionarily distinct’ if genetic sequences sampled at those times differ by a measurable amount of nucleotide or amino acid substitution within the sampled population (Drummond et al. 2003).
 
 Heterochronous data sets are in opposition to ‘isochronous’ data sets, i.e. alignments that contain sequences sampled simultaneously, or over a time range whose duration is trivial compared to the evolutionary timescale of the species under investigation.
+
+
+***
+
+
+
+![461828_1_En_10_Fig1_HTML](https://github.com/user-attachments/assets/bc0c54f0-7dba-43e6-915c-6ac82cf03cce)
+
+Figure: a) Isochronous phylogeny, b) heterochronous phylogeny, c) heterochronous temporal signal representation ([reference](https://link.springer.com/chapter/10.1007/978-3-030-60181-2_10))
+
+
+***
 
 Many RNA viruses evolve so rapidly that sequences sampled only weeks or months apart may be evolutionarily distinct, and as such their sequences and sampling times constitute heterochronous data sets, such as Influenza A virus related data.
 
@@ -17,7 +27,7 @@ The sampling dates of IAV sequences thus contain information about the rate of s
 Phylogenies whose branch lengths represent time (‘time trees’ or ‘clock trees’) have advantages over those measured as genetic distance, as the timescale provides a common frame of reference that enables evolutionary change to be directly compared with known historical events.
 
 
-## Why checking a data set temporal signal is important to make time trees.
+## Why checking a data set temporal signal is important to make time trees
 
 To make time-scaled phylogenies, for instance using maximum-likelihood methods with TreeTime or Bayesian methods with BEAST or BEAST2, it is important to check the sequences temporal signal.
 
@@ -34,9 +44,19 @@ Given a molecular phylogeny and the dates of sampling for each sequence, TempEst
 
 Examination of the latter can help identify data quality problems, including errors in data annotation, sample contamination, sequence recombination, or alignment error.
 
+![image](https://github.com/user-attachments/assets/96f67a09-dfa7-4a45-b0df-65adec429d96)
+
+
 
 ***
 
+# How to use TempEst to assess the temporal signal of a data set
+
+## TempEst software
+This part uses TempEst, if you do not have TempEst installed, be sure to install it using the following links:
+- Windows: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=2
+- Mac: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=1
+- Linux: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
 
 ## Getting the data set
 
