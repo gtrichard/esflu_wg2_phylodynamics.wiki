@@ -1,9 +1,10 @@
-```
-This part uses Alivew, if you do not have AliView installed, be sure to install using the following links:
+## AliView
+
+This part uses AliView, if you do not have AliView installed on your computer, be sure to install it using the following links:
 - Windows: https://ormbunkar.se/aliview/downloads/windows/windows-version-1.28/without_installer_version/
 - Mac: https://ormbunkar.se/aliview/downloads/mac/AliView-1.28-app.zip
 - Linux: https://ormbunkar.se/aliview/downloads/linux/linux-version-1.28/
-```
+
 
 
 ## FASTA files content and visualization
