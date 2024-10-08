@@ -16,6 +16,10 @@
 
 6. ...
 
-## Exporting the tree as PDF
+## Saving the FigTree instance to complete your modification of the tree later
 
 7.
+
+## Exporting the tree as PDF
+
+8.
