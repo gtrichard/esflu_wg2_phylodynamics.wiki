@@ -1,0 +1,1 @@
+Once BEAST is running or after it has finished, its possible to check on how the analysis has progressed.
