@@ -1,5 +1,7 @@
 In this part, we will use BEAUTi to make XML files that will be run in BEAST to select the appropriate models based on the dataset.
 
+#Import the sequence alignment
+
 1. Open BEAUti.
 
 ![BEAUTi_open](https://github.com/user-attachments/assets/48e4780c-ed2a-46e0-bfe6-c6d2321c796a)
@@ -7,6 +9,8 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 2. Drag-and-drop the fasta file containing the aligned sequences into the BEAUTi window. Alternatively, use File --> Open and select the fasta file. For this example, the file `dataset/FASTA aligned/H1avN2_France_2020-2022.HA.mafft.fasta` has been used. The fasta file will then be listed under the **Partitions** tab, and you can see the filename, the number of taxa and sites as well as the data type.
 
 ![BEAUti_load_alignment](https://github.com/user-attachments/assets/1d197ce9-4d99-4f2a-947d-ef0d4edd9f2f)
+
+#Add tip dates
 
 3. Click on the **Tips** tab and you will be able to see all of the headers for the sequences in the fasta file. 
 
@@ -16,7 +20,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 ![BEAUTi_Tips_Tab_2](https://github.com/user-attachments/assets/1db68f1f-0ae9-481b-921e-a0db1a5a13b2)
 
-5. At first, the **Date**,  **Uncertainty** and **Height** columns will contain **0.0** for each value. The headers for these sequences contain the date. These can be read using the **Parse Dates** button, which will open a window.
+5. At first, the **Date**, **Uncertainty** and **Height** columns will contain **0.0** for each value. The headers for these sequences contain the date. These can be read using the **Parse Dates** button, which will open a window.
 
 ![BEAUTi_Tips_Tab_3](https://github.com/user-attachments/assets/30ff3f4d-91c1-45b1-aeac-8d7fc795c372)
 
@@ -32,6 +36,8 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 **NOTE:** If you use ISO dates, these can be incomplete (e.g., YYYY or YYYY-MM and not YYYY-MM-DD). BEAUTi can account for this using the **Uncertainty** value, select **Tip date sampling** as **Sampling uniformly from precision** and then repeat Steps 6 and 7 to update this.
 
+#Set the Site Model
+
 8. Click on the **Sites** tab. This is where we can include what DNA substitution we want to use. For influenza A sequence data the **Shapiro, Rambaut and Drummond 2006 (SRD06)** preset model can be used. This sets the following parameters:
 * Substitution Model: HKY
 * Base frequencies: Estimated
@@ -45,13 +51,19 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 If you are not using influenza A data, then the substitution model should be assessed but can be inferred using other tools e.g., IQ-Tree or JModelTest.
 
+#Set the Clock Model
+
 9. Click the **Clocks** tab. Here we can specify what clock model we want to use. Using the correct clock model for your dataset is crucial in ensuring the analyses are accurate. As such, this is one of the variables we will test as part of the model selection. We will compare the **Strict clock** and the **Uncorrelated relaxed clock with Lognormal distribution** models.
 
 ![BEAUTi_Clocks_Tab](https://github.com/user-attachments/assets/eff6fc6b-1d9d-4923-8090-25ae8e7784c2)
 
+#Set the Tree Prior
+
 10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assumes that the population size (or the number of sequences) remained constant throughout the time period that the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
 
 ![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/444b433a-5cd6-40f0-a670-4ba9ab3efd71)
+
+#Set the Chain Length and MLE Analysis
 
 11. Click on the **MCMC** tab. Here we can set the length of the analysis or **chain** and how often we want to sample or **log** the outputs.  Set the **Length of chain:** to **50,000,000** and **Log parameters every:** to **20,000**. It is good practice to include the site model, clock model, tree prior and the length of the chain in the **File name stem** so that it is easy to keep track of the different files. This analysis has used the srd06 site model (srd06), with a strict clock (or sc), a constant size (or cs) tree prior, and 50,000,000 (50m) chains, so we have included **srd06_sc_cs_50m** in the file name stem. Select the **Add .txt suffix** option as well.
 
@@ -66,6 +78,8 @@ If you are not using influenza A data, then the substitution model should be ass
 13. Set the **Number of path steps:** to **50**, and **Log likelihood every:** to **500**. Leave the **Length of chains:** as **1,000,000**. Click **OK** to return to the **MCMC** tab.
 
 ![BEAUTi_MLE_Tab_3](https://github.com/user-attachments/assets/012a1383-1043-4812-8857-c5106fd1b1c0)
+
+# _[Optional - Discrete Trait Analysis]_
 
 14. _[Optional - Discrete Trait Analysis]_ If you want to perform **discrete trait analyses** there are additional parameters to test. Firstly, we need to import the traits that we want to analyse. Click on the **Traits** tab. This is where we can add the associated metadata for the trait we want to analyse. The trait can be **any discrete factor (e.g., country, region, host, taxonomic order)**, but analysis of continuous traits (e.g., longitude and latitude) requires a different setup. 
 
@@ -100,6 +114,8 @@ However, here the **compartment** abbreviation (e.g., NE, NPS) and **compartment
 21. _[Optional - Discrete Trait Analysis]_ Click on the **MCMC** tab and update the **File name stem** to include the site model used for the discrete trait e.g., _symm_ for symmetric site model and _asym_ for an asymmetric site model.
 
 ![BEAUTi_add_traits_8](https://github.com/user-attachments/assets/b8b173a8-5817-4312-ac47-19265dadd3c4)
+
+#Save the XML files
 
 22. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
 
