@@ -51,7 +51,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 ![image](https://github.com/user-attachments/assets/f6abe6b2-43d6-46ab-8824-3bc443e45dbf)
  
 
-- There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver: the output nexus and nwk trees do not contain the temporal data. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can adjust the scale factor to match the branches dates:
+- There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver: the output nexus and nwk trees do not contain the temporal data. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can adjust the scale factor to match the branches dates such as seen below. The Nextstrain pipeline can display TreeTime trees properly, but this is a command-line tool which is out of scope of the current training.
 
 ![image](https://github.com/user-attachments/assets/b64cf69f-289a-420e-9941-f22e6a1ad5e7)
 
