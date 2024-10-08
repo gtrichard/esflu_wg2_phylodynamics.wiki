@@ -1,6 +1,6 @@
 In this part, we will use BEAUTi to make XML files that will be run in BEAST to select the appropriate models based on the dataset.
 
-#Import the sequence alignment
+# Import the sequence alignment
 
 1. Open BEAUti.
 
@@ -10,7 +10,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 ![BEAUti_load_alignment](https://github.com/user-attachments/assets/1d197ce9-4d99-4f2a-947d-ef0d4edd9f2f)
 
-#Add tip dates
+# Add tip dates
 
 3. Click on the **Tips** tab and you will be able to see all of the headers for the sequences in the fasta file. 
 
@@ -36,7 +36,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 **NOTE:** If you use ISO dates, these can be incomplete (e.g., YYYY or YYYY-MM and not YYYY-MM-DD). BEAUTi can account for this using the **Uncertainty** value, select **Tip date sampling** as **Sampling uniformly from precision** and then repeat Steps 6 and 7 to update this.
 
-#Set the Site Model
+# Set the Site Model
 
 8. Click on the **Sites** tab. This is where we can include what DNA substitution we want to use. For influenza A sequence data the **Shapiro, Rambaut and Drummond 2006 (SRD06)** preset model can be used. This sets the following parameters:
 * Substitution Model: HKY
@@ -51,19 +51,19 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 If you are not using influenza A data, then the substitution model should be assessed but can be inferred using other tools e.g., IQ-Tree or JModelTest.
 
-#Set the Clock Model
+# Set the Clock Model
 
 9. Click the **Clocks** tab. Here we can specify what clock model we want to use. Using the correct clock model for your dataset is crucial in ensuring the analyses are accurate. As such, this is one of the variables we will test as part of the model selection. We will compare the **Strict clock** and the **Uncorrelated relaxed clock with Lognormal distribution** models.
 
 ![BEAUTi_Clocks_Tab](https://github.com/user-attachments/assets/eff6fc6b-1d9d-4923-8090-25ae8e7784c2)
 
-#Set the Tree Prior
+# Set the Tree Prior
 
 10. Click on the **Trees** tab. Here we can select the **Tree Prior** we want to use. As with the clock model, this is an important variable in the analyses and which tree prior is best for the dataset will be assessed as part of the model selection. We will compare **Coalescent: Constant Size** and **Coalescent: GMRF Bayesian Skyride** priors. The **Constant size** tree prior assumes that the population size (or the number of sequences) remained constant throughout the time period that the sequences cover, whilst the **GMRF Bayesian Skyride** tree prior does not make this assumption and can be used to illustrate how the population changes over time. We will leave the **Tree Model** as **Random starting tree**.
 
 ![BEAUTi_Trees_Tab](https://github.com/user-attachments/assets/444b433a-5cd6-40f0-a670-4ba9ab3efd71)
 
-#Set the Chain Length and MLE Analysis
+# Set the Chain Length and MLE Analysis
 
 11. Click on the **MCMC** tab. Here we can set the length of the analysis or **chain** and how often we want to sample or **log** the outputs.  Set the **Length of chain:** to **50,000,000** and **Log parameters every:** to **20,000**. It is good practice to include the site model, clock model, tree prior and the length of the chain in the **File name stem** so that it is easy to keep track of the different files. This analysis has used the srd06 site model (srd06), with a strict clock (or sc), a constant size (or cs) tree prior, and 50,000,000 (50m) chains, so we have included **srd06_sc_cs_50m** in the file name stem. Select the **Add .txt suffix** option as well.
 
@@ -115,7 +115,7 @@ However, here the **compartment** abbreviation (e.g., NE, NPS) and **compartment
 
 ![BEAUTi_add_traits_8](https://github.com/user-attachments/assets/b8b173a8-5817-4312-ac47-19265dadd3c4)
 
-#Save the XML files
+# Save the XML files
 
 22. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
 
@@ -131,6 +131,7 @@ You need to save a file for each parameter you are assessing as part of the mode
 * Strict clock with GMRF Bayesian Skyride
 * Uncorrelated relaxed clock with Constant Size
 * Uncorrelated relaxed clock with GMRF Bayesian Skyride
+* _If perform discrete trait analyses there will also be a Symmetric and Assymetric site model for each of these as well_
 
 Once you have made these files you are ready to start running the analyses in BEAST.
 
