@@ -1,3 +1,11 @@
+## FigTree
+This part uses FigTree, if you do not have FigTreeinstalled, be sure to install it using the following links:
+- Windows: https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree.v1.4.4.zip
+- Mac: https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree.v1.4.4.dmg
+- Linux: https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree_v1.4.4.tgz
+
+
+
 ## Launching IQ-TREE
 
 1. There are several tools able to compute Maximum-likelihood (ML) phylogenies. One issue with ML phylogenies is that they can be long to run compared to Neighbour-joining (NJ) phylogenies which are faster but often less accurate. IQ-TREE mixes the best of both worlds thanks to ultrafast bootstrapping (UFBoot) allowing fast ML phylogenies computations, notably by measuring the phylogenies likeliness to cut superfluous bootstraps (for instance computing 250 bootstraps instead of 1000).
