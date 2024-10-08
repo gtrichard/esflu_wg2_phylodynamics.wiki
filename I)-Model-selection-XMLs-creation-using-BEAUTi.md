@@ -73,13 +73,40 @@ If you are not using influenza A data, then the substitution model should be ass
 
 15. _[Optional - Discrete Trait Analysis]_ There are two ways to import the traits. One method is to use the **Import Traits...** button, where you can load the traits from a **tab-delimited** text file. 
 
-However, here the **compartment** abbreviation (e.g., NE, NPS) and **compartment number** (e.g., 44, 56) have been included in the sequence headers and separated by underscores (e.g., A/sw/France/49-230070-3/2022_NE_49_2022.99444444444). We will be using the **compartment number** which is present in the **third field** with underscore delimiters. To add these as traits, click ** Add trait**, this brings up a window, change the **Name** from _Untitled_ to _compartment_number_
+However, here the **compartment** abbreviation (e.g., NE, NPS) and **compartment number** (e.g., 44, 56) have been included in the sequence headers and separated by underscores (e.g., A/sw/France/49-230070-3/2022_NE_49_2022.99444444444). We will be using the **compartment number** which is present in the **third field** with underscore delimiters. To add these as traits, click **Add trait**, this brings up a window, change the **Name** from **Untitled** to **compartment_number**, leave the **Type** as **discrete** and click **OK**. You will see that the headers have been imported under the **Taxon** column header and in the left-hand panel, you will see the **Trait** **compartment_number** and the **Type** **discrete** and click **OK**. You will see that the values are now set to the compartment_number contained in the taxon header.
 
-14. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
+![BEAUTi_add_traits_2](https://github.com/user-attachments/assets/be3b3d78-09bc-45a3-b022-c21e37ba6f3a)
+
+16. _[Optional - Discrete Trait Analysis]_ To import the trait, click **Guess trait values**. This will bring up a window where we can select the order of the traits in the header and the appropriate delimiter. Set the **Defined by its order** to **third** and **with delimiter** as **_** and click **OK**.
+
+![BEAUTi_add_traits_3](https://github.com/user-attachments/assets/38279faf-0e53-4a1f-ae4a-40f7f71656a6)
+
+17. _[Optional - Discrete Trait Analysis]_ You can now see that the compartment_number from the taxon header has been added to the **Value** column. 
+
+![BEAUTi_add_Traits_4](https://github.com/user-attachments/assets/e14d7da3-aedd-4f8f-8486-5f1d99156518)
+
+18. _[Optional - Discrete Trait Analysis]_ Click on the **Partitions** tab and you will see an additional partition, **compartment_number** in the **Partition Name** column under the alignment. The **Data Type** for this partition should also be set to **discrete**.
+
+![BEAUTi_add_traits_5](https://github.com/user-attachments/assets/97871877-f8e5-4295-9feb-8af5533dfa3f)
+
+19. _[Optional - Discrete Trait Analysis]_ For discrete traits you then have to set the appropriate **site and clock models**. Click on the **Sites** tab, and then in the left-hand panel select **compartment_number**. You will see that the option available have changed. For discrete traits, the **Discrete Trait Substitution Model** can either be **Symmetric**, whereby the transitions between two states can be reversible, or **Assymetric**, where the transition can only go in one direction. Both models should be tested for each discrete trait you wish to analyse. Also, check the box to **Infer social network with BSSVS**. 
+
+![BEAUTi_add_traits_6](https://github.com/user-attachments/assets/90047e09-24d1-4529-93a4-19322bc65b58)
+
+20. _[Optional - Discrete Trait Analysis]_ Click on the **Clocks** tab, and then select the **compartment_number** in the left-hand panel. The default clock model will be a **Strict clock** and this can be kept. 
+
+![BEAUTi_add_traits_7](https://github.com/user-attachments/assets/dd8ccd9a-dae2-4139-80ac-fbba40d7389b)
+
+21. _[Optional - Discrete Trait Analysis]_ Click on the **MCMC** tab and update the **File name stem** to include the site model used for the discrete trait e.g., _symm_ for symmetric site model and _asym_ for an asymmetric site model.
+
+![BEAUTi_add_traits_8](https://github.com/user-attachments/assets/b8b173a8-5817-4312-ac47-19265dadd3c4)
+
+22. We're now ready to save this so we can run it in BEAST. Click the **Generate BEAST File...**, this will bring up a window showing the **Unchanged Default Priors**. We don't need to alter any of these, so click **Continue**.
+
 
 ![BEAUTi_MCMC_UnchangedPriors](https://github.com/user-attachments/assets/ecb364ab-5fc6-41eb-9e13-5c29b912c1e7)
 
-15. Select the location you want to save the file and click **Save**. 
+21. Select the location you want to save the file and click **Save**. 
 
 ![BEAUTi_Save](https://github.com/user-attachments/assets/d456e602-7df7-4519-8594-401878592f6a)
 
