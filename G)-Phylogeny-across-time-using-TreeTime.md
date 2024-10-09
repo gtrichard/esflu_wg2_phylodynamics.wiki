@@ -64,7 +64,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 ![image](https://github.com/user-attachments/assets/6a6a564d-b0c5-4e85-9360-f49109113ef2)
 
 
-***
+## Exporting the TreeTime results
 
 
 6. It is possible to export the graphics, including the tree, into a modifiable format to later include these graphics in a figure for a paper. Using Chrome, on the TreeTime result page press `Ctrl+P`, in **Destination** select `Save as PDF`, in **Layout** select `Landscape`, then click **More settings** and in **Scale** select `Custom` and use the value `50`. Finally click save and save the PDF file. This PDF file will later be able to be opened using Inkscape (free) or Adobe Illustrator (paid) to add text, change line width, change dots colors, etc (not covered in this training school). Changing the size of the Chrome window will change the aspect of the resulting tree (height, width, spacing between nodes, etc).
