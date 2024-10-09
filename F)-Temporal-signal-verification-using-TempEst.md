@@ -62,7 +62,10 @@ This part uses TempEst, if you do not have TempEst installed, be sure to install
 
 1. The same data set as the previous parts of the training will be used (H1avN2 swIAV diversity in France), but this time with the sampling dates for each sequence.
 
-Download the data here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta
+Download the data here (click on the small "download raw file" button on the page): https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta
+
+![image](https://github.com/user-attachments/assets/d4fdffd4-48e5-4c4c-a2de-dca69845b98c)
+
 
 2. Open the fasta file with AliView. As you can see, all the sequences metadata have been added within the fasta file header. Dates can be stored in decimal way as seen here, or using the YYYY-MM-DD format. Alternatively, the metadata can be part of an external csv or txt file with the exact sequence name as the first column.
 
