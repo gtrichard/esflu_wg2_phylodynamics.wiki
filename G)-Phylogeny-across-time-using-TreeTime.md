@@ -85,7 +85,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 
 
 
-8. There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver with real accuracy: the output nexus and nwk trees do not contain the temporal information. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can load the .nwk tree and adjust the scale factor to match the branches dates such as seen below.
+8. There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver with real accuracy: the output nexus and nwk trees do not contain the temporal information. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can load the .nwk tree and adjust the scale factor to match the branches dates such as seen below, but this remains unprecise and not acceptable for publication purposes.
 
 ![image](https://github.com/user-attachments/assets/99c0ecda-0d8a-45ab-aac5-974b97a5fb9b)
 
