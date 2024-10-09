@@ -119,8 +119,10 @@ A dataset with a bad temporal signal would look like this for instance (R² = 0.
 
 ![tempest_select_dots](https://github.com/user-attachments/assets/1c663474-fe75-429b-853f-33c3d2961487)
 
-9. Such sequences could be checked more thoroughly before to see if there are any quality issues or mislabeled sampling dates. This can be done by opening the FASTA file with AliView and checking the sequences whose names are highlighted in the TempEst tree and correcting the dates that have been mislabelled, or removing the low quality sequences.
+***
+
+9. Such sequences could be checked more thoroughly to see if there are any quality issues or mislabeled sampling dates. This can be done by opening the FASTA file with AliView and checking the sequences that are highlighted in the TempEst tree and correcting the dates that have been mislabelled, or removing the sequences if they are of low quality.
 
 10. Since this dataset concerns a swine influenza A virus during its epizootic phase, and corresponds to a non-exhaustive sampling since swine influenza is not a notifiable disease, we choose to keep these sequences as they could hold important information and likely deviate from the slope due to insufficient sampling (and we also know that the sequences and the alignment are of good quality).
 
-11. We can now perform time-scaled phylogenetic analyses (be it TreeTime or BEAST) with confidence on this data set.
+11. We can now perform time-scaled phylogenetic analyses (TreeTime or BEAST) with confidence on this data set.
