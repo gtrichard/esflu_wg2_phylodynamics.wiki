@@ -1,8 +1,8 @@
 
 This part compares the phylogenetic structure and branches support of a Neighbour-joining tree with 1000 boostraps computed from the MAFFT webserver (pink) vs 1000 Ultrafastbootstraps from IQ-TREE (blue), using the same alignment. Both trees were opened and compared using FigTree.
 
-ML IQ-TREE file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/IQTREE/H1avN2_France_2020-2022.HA.clean.mafft.fasta.contree
-NJ file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/NJ/H1avN2_France_2020-2022.HA.clean.mafft.NJ.nwk
+- ML IQ-TREE file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/IQTREE/H1avN2_France_2020-2022.HA.clean.mafft.fasta.contree
+- NJ file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/NJ/H1avN2_France_2020-2022.HA.clean.mafft.NJ.nwk
 
 
 1. Some structures are similar between the two approaches, however the branches support is higher with ML phylogeny.
