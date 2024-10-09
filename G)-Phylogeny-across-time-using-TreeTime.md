@@ -1,3 +1,8 @@
+## What is TreeTime
+
+TreeTime is a maximum-likelihood phylodynamic analysis toolkit. Its main advantage compared to Bayesian approaches is speed and ease of use. It is however less modular, less accurate and more limited than BEAST or BEAST2. The webserver version of TreeTime has only few options compared to the command-line version, which for instance allows viral population dynamics computation using skyride approaches, or phylodynamic analyses by calculating the transition between discrete variables along time-scaled phylogenies: https://treetime.readthedocs.io/en/latest/tutorials/mugration.html
+
+
 ## Getting the data
 
 Based on the temporal signal checks done with TempEst, we chose to continue using the complete HA dataset. TreeTime takes as input a fasta, a metadata csv file containing atleast the sequence names and the dates, and optionally a tree file.
