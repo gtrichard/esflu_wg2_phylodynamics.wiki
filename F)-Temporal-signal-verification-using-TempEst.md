@@ -60,9 +60,7 @@ This part uses TempEst, if you do not have TempEst installed, be sure to install
 
 ## Getting the data set
 
-1. The same data set as the previous parts of the training will be used (H1avN2 swIAV diversity in France), but this time with the sampling dates for each sequence.
-
-Download the data here (click on the small "download raw file" button on the page): https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta
+1. The same data set as the previous parts of the training will be used (H1avN2 swIAV diversity in France), but this time with the sampling dates for each sequence. Download the data here (click on the small "download raw file" button on the page): https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta
 
 ![image](https://github.com/user-attachments/assets/d4fdffd4-48e5-4c4c-a2de-dca69845b98c)
 
