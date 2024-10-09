@@ -19,3 +19,7 @@ In this part, we will set up BEAST to run the XML files created in the previous 
 4. Click the **Run** button and this will begin the analysis. This can take a long time depending on the computing resources you have available, but the output does tell you how quickly the process is going so you can work this out.
 
 ![Running_BEAST_3](https://github.com/user-attachments/assets/5a4f872e-10bd-4013-8b76-2bff2e699442)
+
+5. Whilst BEAST is running you will see multiple files generated all starting with the file name stem that you provided when setting up the XML in BEAUTi, but with different endings:
+* ***.log.txt**
+
