@@ -114,7 +114,7 @@ A dataset with a bad temporal signal would look like this for instance (R² = 0.
 
 ***
 
-8. However, few sequences deviate from the slope. Hold-click on around these dots while holding the "Shift" key or your keyboard. This will highlight the sequences on the other panels such as the tree panel. Such sequences could be checked more thoroughly to see if there are any quality issues or mislabeled sampling dates. However, since this dataset concerns a swine influenza A virus during its epizootic phase and remains partial and non-exhaustive sampling since swine influenza is not a notifiable disease, we choose to keep these sequences (we also know that the sequences and the alignment are of good quality).
+8. However, few sequences deviate from the slope. Hold-click on around these dots while holding the "Shift" key or your keyboard. This will highlight the sequences on the other panels such as the tree panel. Such sequences could be checked more thoroughly to see if there are any quality issues or mislabeled sampling dates. However, since this dataset concerns a swine influenza A virus during its epizootic phase and remains partial and non-exhaustive sampling since swine influenza is not a notifiable disease, we choose to keep these sequences (we also know that the sequences and the alignment are of good quality). If the highlighted sequences were questionnable, they could be removed from the original fasta file before performing time-scaled phylogenies analyses.
 
 ![tempest_select_dots](https://github.com/user-attachments/assets/1c663474-fe75-429b-853f-33c3d2961487)
 
