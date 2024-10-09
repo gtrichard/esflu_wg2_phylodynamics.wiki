@@ -1,6 +1,6 @@
 # Background concerning time-scaled phylogenies
 
-## Time scaled phylogenies
+## Heterochronous genetic data sets
 
 This text is based on the [TempEst article](https://academic.oup.com/ve/article/2/1/vew007/1753488) https://academic.oup.com/ve/article/2/1/vew007/1753488
 
