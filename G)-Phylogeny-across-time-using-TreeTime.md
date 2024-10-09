@@ -52,11 +52,16 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 
 ![image](https://github.com/user-attachments/assets/6a6a564d-b0c5-4e85-9360-f49109113ef2)
 
+- It is possible to export the graphics, including the tree, into a modifiable format. Using Chrome, on the TreeTime result page press `Ctrl+P`, in `Destination` select "Save as PDF", in `Layout` select "Landscape", then click `More settings` and in `Scale` select "Custom" and use the value "50". Finally click save and save the resulting PDF file. This PDF file will later be able to be opened using Inkscape (free) or Adobe Illustrator (paid) to add text, change line width, etc (not covered in this training school).
+
+![treetime_export](https://github.com/user-attachments/assets/6a6799e1-d4f1-44f9-b664-f8237e6891f9)
+
+
 - Click the "Download results (.zip)" button on the TreeTime result page. You can check the output files description by clicking "List of files in download archive".
 ![image](https://github.com/user-attachments/assets/f6abe6b2-43d6-46ab-8824-3bc443e45dbf)
  
 
-- There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver with real accuracy: the output nexus and nwk trees do not contain the temporal information. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can adjust the scale factor to match the branches dates such as seen below. The Nextstrain pipeline can display TreeTime trees properly, but this is a command-line tool which is out of scope of the current training.
+- There is sadly no proper way of displaying TreeTime time-scaled trees outside of what TreeTime produces on the webserver with real accuracy: the output nexus and nwk trees do not contain the temporal information. Only the tree.json file contains the information and only TreeTime can make use of it. Using FigTree you can load the .nwk tree and adjust the scale factor to match the branches dates such as seen below.
 
 ![image](https://github.com/user-attachments/assets/99c0ecda-0d8a-45ab-aac5-974b97a5fb9b)
 
