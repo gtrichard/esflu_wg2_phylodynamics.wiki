@@ -42,7 +42,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 
 ## Reviewing the TreeTime results
 
-3. By default TreeTime displays the phylogenetic tree colored by time:
+3. By default TreeTime displays the phylogenetic tree colored by time. Hovering the nodes will display all information about the sequence (name, metadata, dates, etc).
 
 ![image](https://github.com/user-attachments/assets/6949e944-7925-4c10-b6fb-79fad6a1637e)
 
@@ -50,7 +50,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 ***
 
 
-4. You can however choose to color the branches by county, which corresponds to different parts of France:
+4. You can choose to change the color the branches by county, which corresponds to different parts of France:
 
 ![image](https://github.com/user-attachments/assets/16ad653f-00ca-4390-b0b3-5fd6635cf0af)
 
@@ -67,7 +67,7 @@ A_sw_France_22-200278_2020_NE_22_2020.425, 2020.425, 22
 ## Exporting the TreeTime results
 
 
-6. It is possible to export the graphics, including the tree, into a modifiable format to later include these graphics in a figure for a paper. Using Chrome, on the TreeTime result page press `Ctrl+P`, in **Destination** select `Save as PDF`, in **Layout** select `Landscape`, then click **More settings** and in **Scale** select `Custom` and use the value `50`. Finally click save and save the PDF file. This PDF file will later be able to be opened using Inkscape (free) or Adobe Illustrator (paid) to add text, change line width, change dots colors, etc (not covered in this training school). Changing the size of the Chrome window will change the aspect of the resulting tree (height, width, spacing between nodes, etc).
+6. It is possible to export the graphics, including the tree, into a modifiable format to later include these graphics in a figure for a paper. Using Chrome, on the TreeTime result page press `Ctrl+P`, in **Destination** select `Save as PDF`, in **Layout** select `Landscape`, then click **More settings** and in **Scale** select `Custom` and use the value `50`. Finally click `Save` and save the PDF file. This PDF file will later be able to be opened with Inkscape (free) or Adobe Illustrator (paid) to add text, change line width, change dots colors, etc (not covered in this training school). Changing the size of the Chrome window will change the aspect of the resulting tree (height, width, spacing between nodes, etc).
 
 
 ![treetime_export](https://github.com/user-attachments/assets/9e971ad3-9c65-4442-a20b-2583454a3466)
