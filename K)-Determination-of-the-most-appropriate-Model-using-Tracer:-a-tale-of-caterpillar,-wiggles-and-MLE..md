@@ -10,6 +10,6 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 
 2. Click on the **Trace** button and you will see a trace of the different states that were determined during the analysis. The **burn-in** or the number of samples that will be discarded from the beginning of the run will be in grey, whilst the remaining states used in the analysis will be in blue. The number of states discarded as burn-in is listed in the top left-hand corner where the different trace files are listed. The burn-in should be **at least 10% of the total number of states** however, this may need to be increased for certain runs depending on the results.
 
-![Tracer_2](https://github.com/user-attachments/assets/13da3b86-4c51-4782-b463-f4f5e298913c)
+![Tracer_2](https://github.com/user-attachments/assets/bdb70c6f-8473-4f96-9977-5fad338b370e)
 
 
