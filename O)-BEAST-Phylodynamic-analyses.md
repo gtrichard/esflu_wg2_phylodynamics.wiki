@@ -233,3 +233,35 @@ Alongside Markov Jumps computation, the Markov Rewards are also measured. These 
 
 ## Bayes Factors
 
+1. Following the Markov Jumps XML creation above, during the construction of a BEAST XML in the "Sites" panel, select a symmetric or an asymmetric model depending on your trait (transitions between discrete states in only one direction or in both direction) and tick `Infer social network with BSSVS`.
+
+2. Continue making the XML as usual using BEAUTi and run the XML with BEAST. Once the run is finished, the BSSVS option will generated an additional `traitname.rates.log` file, for instance `Regions.rates.log`.  You can download such file here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/H1avN2_Regions_HA_srd06_sc_cs_asym_mj_50m.Regions.rates.log
+
+3. Download and launch SpreaD3 from here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/SpreaD3/spread3-v0-9-7-1rc.jar
+
+4. Click on "Log file from BSSVS analysis". Click on "Load log file" and select the `H1avN2_Regions_HA_srd06_sc_cs_asym_mj_50m.Regions.rates.log` file. Click on Setup and select the `Regions_HA.txt` that you can get here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/SpreaD3/Regions_HA.txt. Click on Generate and save the output to a new file. 
+![Spread3_bayes_factors](https://github.com/user-attachments/assets/32e020c0-0cd3-4121-b6eb-112daed89fba)
+
+5. Openning the SpreaD3 output (shown below) will give you a Bayes Factor values and a Posterior probability. The Bayes Factor values are complementary to the Markov Jumps values by giving them statistical support.
+
+```
+FROM	TO	BAYES_FACTOR	POSTERIOR PROBABILITY
+22	29	103.35053252671017	0.9257860237751361
+22	35	869.0383330195954	0.9905566048216865
+22	44	0.4636206135553845	0.052994111765359404
+22	49	4.657206484076403	0.359848905677147
+22	50	3.2320745747549737	0.2806354849461171
+22	53	0.3732201454188834	0.04310632151983113
+22	56	98.3996044567187	0.9223419620042218
+22	72	3.096725396076027	0.27208087990223306
+22	North	1.1082723905953638	0.11798689034551717
+29	35	2.7546866096358267	0.24952783024108433
+29	44	0.5142020889734011	0.05843795133874014
+29	49	0.5622219205008682	0.0635484946117098
+29	50	0.5601232057566515	0.06332629707810243
+29	53	1.303938529317628	0.1359848905677147
+29	56	10.196496524380395	0.551716475947117
+29	72	1.1047242229520726	0.1176535940451061
+29	North	0.945499083700009	0.10243306299300078
+35	44	1121.601084822061	0.9926674813909565
+```
