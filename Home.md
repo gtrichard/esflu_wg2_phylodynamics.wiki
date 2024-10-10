@@ -25,19 +25,13 @@ Make sure you install the following tools and that they are working on the compu
 
 ## Travelling to the training school
 
-The training will take place at IZSLER headquarters located at [Via Antonio Bianchi, 7/9, 25124 Brescia BS, Italie](https://www.google.com/maps/place//data=!4m2!3m1!1s0x4781760a7990b429:0xe0f719002ed20e3e?sa=X&ved=1t:8290&ictx=111)
-
-The easiet to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia. There's a connection available every hour: https://autostradale.it/?lang=en-GB
-
-## Reaching the Training School room
-
-The training school will take place at Via Cremona, 284 25124 Brescia, Italy in the room "aule Formazione-AULA C" (Room C). Here's a detailled plan and instructions to reach the location:
+The training will take place at IZSLER headquarters at [Via Cremona, 284, 25124 Brescia BS, Italy](https://maps.app.goo.gl/qRuAxGfiWR9MBQdQ9). The Course will be in "aule Formazione-AULA C" (Room C). Here is a detailled plan to reach the entrance:
 
 PDF: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/ff0cbd8ae316c77a8eae7fc48b1a0fe705576a80/How_to_reach_the_training_school.pdf
 
 ![image](https://github.com/user-attachments/assets/c771ed95-0f7d-45da-bf25-1cc35c2762fe)
 
-
+The easiest to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia city center. There's a connection available every hour: https://autostradale.it/?lang=en-GB
 
 ## Accommodation
 
