@@ -12,7 +12,7 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 
 ![Tracer_2](https://github.com/user-attachments/assets/415b381f-1918-4d51-bc9d-72bafee22148)
 
-3. A suitable trace resembles a **caterpillar** where the trace varies with equal distribution around a central value. All of the traces in this example are ok, except maybe `H1avN2_HA_srd06_ur_skyride_50m.log.txt` where the trace does not fluctuate evenly as the number of states increases. 
+3. A suitable trace resembles a **caterpillar** where the trace runs horizontally across the middle of the windowwith equal distribution around a central value. All of the traces in this example are ok, except maybe `H1avN2_HA_srd06_ur_skyride_50m.log.txt` where the trace does not fluctuate evenly as the number of states increases. 
 
 ![Tracer_3](https://github.com/user-attachments/assets/94e17a48-0109-4682-85e9-1c07d7fae018)
 
@@ -23,6 +23,12 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 5. The statistics **joint**, **prior**, **likelihood**, **treeModel.rootHeight**, **age(root)** and **treeLength** are common to all models and should have good traces and ESS values for selection.
 
 ![Tracer_5](https://github.com/user-attachments/assets/a4f41bd9-0d45-4a52-aca4-d85e78cd6b6b)
+
+6. The **age(Root)** is important and should be similar regardless of the variables selected in the model, and should be reasonable to the data within the alignment (e.g., if all your data is from the years 2020 to 2024, then an age(root) value of 2019 would be reasonable, but 1980 may not be). You can compare the different statistics by selecting the different trace files and then clicking on the **Estimates** tab. In this example, trace file 3, (`H1avN2_HA_srd06_ur_cs_50m.log.txt`), is lower than the other three trace files with a much greater standard deviation.
+
+![Tracer_6](https://github.com/user-attachments/assets/39c3c79e-525f-4fe6-8eee-f40dac376987)
+
+
 
 
 
