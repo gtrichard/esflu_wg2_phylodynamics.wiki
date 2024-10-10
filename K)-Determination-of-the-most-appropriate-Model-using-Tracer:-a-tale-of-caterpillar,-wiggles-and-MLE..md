@@ -34,7 +34,23 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 
 # Evaluate which model is best
 
-7. If you want to see which is the best model for your data before the BEAST and MLE analyses have been completed, you can do this in Tracer also. Click on the **likelihood** statistic in the **Traces** panel. In this example, trace files 3 and 4 have a value closer to zero than trace files 1 and 2 (the y-axis is inverted so the values closest to 0 are towards the top). Both of these trace files were generated using the **uncorrelated relaxed clock**, suggesting this is the most appropriate clock model to use for this dataset. If you look at the mean likelihood values in the Summary Statistic window for trace files 3 and 4, you'll see these are very similar (-5923.5505 for trace file 3, and  -5922.1707) for trace file 4). These likelihood values are actually log MLE values, which means that if you subtract one from the other, the different is a Bayes Factor (-5922.1707 - -5923.5505 = 1.38 so the Bayes Factor is 1.38). [Bayes Factors](https://en.wikipedia.org/wiki/Bayes_factor) are a ratio of two competing statistical models and can be used to quantify the support for one model over another (t
+7. If you want to see which is the best model for your data before the BEAST and MLE analyses have been completed, you can do this in Tracer also. Click on the **likelihood** statistic in the **Traces** panel. 
+
+In this example, trace files 3 and 4 have a value closer to zero than trace files 1 and 2 (the y-axis is inverted so the values closest to 0 are towards the top). Both of these trace files were generated using the **uncorrelated relaxed clock**, suggesting this is the most appropriate clock model to use for this dataset. If you look at the mean likelihood values in the Summary Statistic window for trace files 3 and 4, you'll see these are very similar (-5923.5505 for trace file 3, and  -5922.1707) for trace file 4). These likelihood values are actually log MLE values, which means that if you subtract one from the other, the difference is a Bayes Factor (-5922.1707 - -5923.5505 = 1.38 so the Bayes Factor is 1.38). [Bayes Factors](https://en.wikipedia.org/wiki/Bayes_factor) are a ratio of two competing statistical models and can be used to quantify the support for one model over another. The larger the Bayes Factor the greater the support for that model. Based on this trace file 4, generated using the **uncorrelated relaxed clock** and the **skyride** tree prior best suited the data and should be selected.
+
+![Tracer_7](https://github.com/user-attachments/assets/e65ffe7c-6ed1-4da1-ac79-c700d9730dc5)
+
+8. Due to the way that Tracer calculates the likelihood values from the log files, there can be errors. **It is best practice to assess the models using the outputs of the MLE analysis stored in the ***.mle.result.txt** file. Open this file and you will see the values for the **path-sampling (PS)** MLE analysis and then the **stepping-stone sampling (SS)** MLE analysis, with the final value for each denoted on a separate line.
+
+![MLE_check](https://github.com/user-attachments/assets/c1074171-4ab6-4177-ab63-ed16e6a06869)
+
+9. If you take each of the PS and SS values for the four runs you will get these results:
+
+|Trace File|PS MLE Value|SS MLE Value|
+|:--------:|:----------:|:----------:|
+|H1avN2_HA_srd06_sc_cs_50m|-6515.083966004753|-6518.011914069483|
+|H1avN2_HA_srd06_sc_skyride_50m|-6522.1673886323315|-6526.400012317572|
+|H1avN2_HA_srd06_ur_cs_50m|-6505.646785619718|-6505.646785619718|
 
 
 
