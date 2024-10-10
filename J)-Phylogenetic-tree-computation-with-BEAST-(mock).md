@@ -23,6 +23,7 @@ In this part, we will set up BEAST to run the XML files created in the previous 
 5. Whilst BEAST is running you will see multiple files generated all starting with the file name stem that you provided when setting up the XML in BEAUTi, but with different endings:
 * ***.log.txt** contains all of the computations that are conducted as part of the analysis.
 * ***.trees.txt** contains all of the trees that are generated as part of the analysis. With BEAST each chain generates a different tree, so that at the end of the analysis, this file will contain 10,000 different trees using the same dataset. We will process this later to generate a single tree.
+* ***.ops.txt** this file won't be generated immediately but will be produced at the end of the initial BEAST analysis and before the MLE analysis begins. This file contains optimised operator values that have been determined during the BEAST analysis. If you were to repeat the analysis, you may want to consider these optimised values.
 * ***.mle.log.txt** this file won't be generated immediately but will start after the initial BEAST analysis is completed and one the MLE analysis has started. Like with the *.log.txt file, this file contains the computations performed as part of the MLE analysis.
 * ***.mle.log.result.txt** similar to the *.mle.log.txt file, won't be produced immediately and is only produced once the MLE analysis is finished.
 
