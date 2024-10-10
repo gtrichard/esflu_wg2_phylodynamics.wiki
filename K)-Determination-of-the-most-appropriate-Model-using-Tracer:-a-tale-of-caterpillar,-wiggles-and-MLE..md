@@ -12,7 +12,19 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 
 ![Tracer_2](https://github.com/user-attachments/assets/415b381f-1918-4d51-bc9d-72bafee22148)
 
-3. A suitable trace looks like a **caterpillar** where the trace varies with equal distribution around a central value. All of the traces in this example are ok, except maybe that from `H1avN2_HA_srd06_ur_skyride_50m.log.txt` where the trace does not fluctuate evenly as the number of states increases. 
+3. A suitable trace resembles a **caterpillar** where the trace varies with equal distribution around a central value. All of the traces in this example are ok, except maybe `H1avN2_HA_srd06_ur_skyride_50m.log.txt` where the trace does not fluctuate evenly as the number of states increases. 
+
+![Tracer_3](https://github.com/user-attachments/assets/94e17a48-0109-4682-85e9-1c07d7fae018)
+
+4. On the left-hand side of the Tracer window there is a box containing the summary statistics of the different variable traces produced by the analysis. The different columns denote the **Statistic**, the **Mean** value of that statistic, the **Effective Sampling Size (ESS)** which is a measure of the number of states sampled and the statistic **Type**. The ESS column is particularly important and the values should be **greater than 200**. When the ESS value for a statistic is less than 100 the font colour will be red, and ESS values of 100-200 will have an orange font colour. Low ESS values will tend to have poor traces and vice versa. 
+
+![Tracer_4](https://github.com/user-attachments/assets/59f89231-a82f-4fcd-9b55-5a1e99bac46d)
+
+5. The statistics **joint**, **prior**, **likelihood**, **treeModel.rootHeight**, **age(root)** and **treeLength** are common to all models and should have good traces and ESS values for selection.
+
+![Tracer_5](https://github.com/user-attachments/assets/a4f41bd9-0d45-4a52-aca4-d85e78cd6b6b)
+
+
 
 
 
