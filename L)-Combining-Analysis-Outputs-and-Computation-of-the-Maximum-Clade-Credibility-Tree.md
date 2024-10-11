@@ -2,4 +2,4 @@ Once you have generated the BEAST output files, we need to combine them and remo
 
 # Combine output files using LogCombiner
 
-1. Open LogCombiner 
+1. Open LogCombiner and drag-and-drop the two *.log.txt files into the window. For the purposes of this tutorial, a second copy of the `H1avN2_HA_srd06_ur_cs_50m` has been created with the **_run2** ending.
