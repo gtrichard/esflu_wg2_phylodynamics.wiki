@@ -19,7 +19,11 @@
 
 4. Run the XML with BEAST (follow the details in this chapter of the training: https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/J)-Phylogenetic-tree-computation-with-BEAST-(mock)
 
-5. After verifying that the chosen model is adequate with Tracer (https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/K)-Determination-of-the-most-appropriate-Model-using-Tracer:-a-tale-of-caterpillar,-wiggles-and-MLE.), open TreeAnnotator, select the .trees.txt file with and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20result%20example/H1avN2_France_2020-2022.HA.mafft_sc_cs_cauchy_50m.mcctree.txt. The provided files coordinates are jittered by a wide margin to protect the original location of the samples.
+5. After verifying that the chosen model is adequate with Tracer (https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/K)-Determination-of-the-most-appropriate-Model-using-Tracer:-a-tale-of-caterpillar,-wiggles-and-MLE.), open TreeAnnotator, select the .trees.txt file with and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
+
+https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20result%20example/H1avN2_France_2020-2022.HA.mafft_sc_cs_cauchy_50m.mcctree.txt. 
+
+**The provided file coordinates are randomly jittered by a wide margin (up to 100km) to protect the original location of the samples and the links thus do not correspond to real life data. The sequences data set is also partial**.
 
 ![beast_treeannotator](https://github.com/user-attachments/assets/90f31ba3-0fc7-4564-b232-9f5e600d71cc)
 
@@ -38,18 +42,7 @@
 
 ![image](https://github.com/user-attachments/assets/2f6c7010-acbe-4fa6-a769-f1444d33f6b1)
 
-
 9. Click the top right button, load the mcctree.txt file and click the small blue arrow button.
-
-![evolaps_loading](https://github.com/user-attachments/assets/1636deec-1289-44dc-8795-720fdd13ee3b)
-
 
 10. Start analysing the phylogeographic data using the different panels (Paths, Transitions...)
 
-![image](https://github.com/user-attachments/assets/ddd21e12-bd5f-4286-bf5a-89182b5c3460)
-
-![evolaps_spread](https://github.com/user-attachments/assets/16d2727c-b19d-4ee6-94e9-a2ca4cf68eb7)
-
-![image](https://github.com/user-attachments/assets/d722932a-c41c-44d6-b39f-e7eee7633e7d)
-
-![evolaps_links](https://github.com/user-attachments/assets/13ca3747-c1fc-4657-bd42-53ca6a72f8f5)
