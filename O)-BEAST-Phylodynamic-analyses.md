@@ -207,7 +207,7 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20S
 
 7. The only way to produce the adequate text automaticaly is currently to use a Rscript that is stored here: https://github.com/gtrichard/beast_tools/blob/main/make_markov_jumps_xml.R. By changing the parameters it will generate the equivalent of the XML text above for your own dataset. If you have any question regarding it, you can post a github issue in this repository.
 
-8. Once the BEAST run is complete, a log.txt file will be obtained, such as the following one, which can be opened with Tracer: 
+8. Once the BEAST run is complete, a log.txt file will be obtained, such as the following one, which can be opened with Tracer: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/H1avN2_Regions_HA_srd06_sc_cs_asym_mj_50m.log.txt
 
 9. The Markov Jumps "from" the different states can be checked. This represents how frequently the virus transitionned from a given trait value to all the other (here, from which county the virus came the most).
 
