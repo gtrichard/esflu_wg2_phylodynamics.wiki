@@ -1,4 +1,4 @@
-In this part, we will use BEAUTi to make XML files that will be run in BEAST to select the appropriate models based on the dataset.
+In this part, we will use BEAUTi to make XML files that will be run in BEAST to select the appropriate models based on the dataset. This is an important step in any phylodynamic analysis as using the wrong model can not only lead to unnecessarily long computational times, but also lead to inaccurate results.
 
 # Import the sequence alignment
 
