@@ -51,6 +51,7 @@ In this example, trace files 3 and 4 have a value closer to zero than trace file
 |H1avN2_HA_srd06_sc_cs_50m|-6515.083966004753|-6518.011914069483|
 |H1avN2_HA_srd06_sc_skyride_50m|-6522.1673886323315|-6526.400012317572|
 |H1avN2_HA_srd06_ur_cs_50m|-6505.646785619718|-6505.646785619718|
+|H1avN2_HA_srd06_ur_skyride_50m|-6518.71854038896|-6522.108173115917|
 
 
 
