@@ -55,6 +55,8 @@ In this example, trace files 3 and 4 have a value closer to zero than trace file
 
 The traces with the PS and SS MLE values closest to 0 are `H1avN2_HA_srd06_ur_cs_50m` and `H1avN2_HA_srd06_sc_cs_50m`. Both trace files used the **Constant size** tree prior but different clock models. Looking at the Bayes Factors between these two traces, they are **9.4** and **12.4** for the PS and SS analyses, respectively in favour of the **Uncorrelated Relaxed Clock with the Constant Size tree prior** which should then be taken forward.
 
+As there can be differences between different BEAST runs using the same XML file, it is advisable to run multiple (at least two) runs of the selected analysis and combine the output files. This can also be useful if you are getting lower ESS values even with relatively long chain lengths (greater than or equal to 200 million chains).
+
 **NOTE:** If you are comparing Symmetric and Assymmetric models for discrete traits this can be done in the same way described above.
 
 
