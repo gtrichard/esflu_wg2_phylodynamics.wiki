@@ -22,13 +22,9 @@ This part of the training assumes that you already know how to use BEAUti to gen
 
 ![same_locations_sampled_error](https://github.com/user-attachments/assets/7eb92566-cc07-43db-9c84-f5cb1344ddb1)
 
-***
-
 ## BEAST
 
 4. Run the XML with BEAST.
-
-***
 
 5. Once the BEAST runs are finished, verify that the chosen model is adequate with Tracer by openning the .log.txt file, note how many trees must be discarded to keep the converging part of the combined wiggle, open TreeAnnotator, select the .trees.txt file and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
 
@@ -49,8 +45,6 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20c
 7. Open the mccTree with FigTree to be sure that everything is fine with your phylogeny.
 
 ![figtree_time](https://github.com/user-attachments/assets/74e7d81e-4a19-4fe5-aa0e-95d741c545a1)
-
-***
 
 
 ## EvoLaps
