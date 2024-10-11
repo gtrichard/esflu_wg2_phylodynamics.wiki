@@ -4,21 +4,27 @@
 
 ![image](https://github.com/user-attachments/assets/d38278e0-1253-44e8-adf5-db47ff02c109)
 
+***
+
 2. Once the BEAST run is finished, the `.log.txt` file and the `.trees.txt` will be visible. Download example files from this zip and extract them. These are similar data to the one used in the training (swIAV H1avN2 from France) run with a strict clock, skyride coalescent model:
 
 https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20Skyride/HA.1C.2.4_ns.srd06_sc_sr_50m.zip
 
 ![image](https://github.com/user-attachments/assets/ef8cf267-143e-411a-922b-c467b4374146)
 
-
+***
 
 3. Open Tracer and import the `HA.1C.2.4_ns.srd06_sc_sr_50m.log.txt`. Then click `Analysis > GMRF Skyride Reconstruction`. Under Trees log file, click browse and select the `HA.1C.2.4_ns.srd06_sc_sr_50m.trees.txt` file. Indicate the Age of youngest tip, which is in the case of this training data `2022.9944444`. Click OK.
 
 ![GMRF_skyride](https://github.com/user-attachments/assets/aadb61d9-45f1-42e1-96cc-8b97d0699a8f)
 
+***
+
 4. After the analysis is done, a plot will be displayed, reprensenting the viral population dynamics across time, starting from the tree root up to the youngest branch tip. The analysed virus was introduced from another country to France and was detected during its epizootic phase and later during a maintenance phase, the GMRF Skyride Reconstruction graphic fits such a narrative.
 
 ![skyride_population](https://github.com/user-attachments/assets/e718292c-74e8-40af-b123-f2eebf45b7a0)
+
+***
 
 5. The underlying data can be exported to a table to create graphics using excel or R:
 
@@ -32,19 +38,29 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20S
 
 1. Markov Jumps are a specific kind of phylodynamic analyses measuring the transitions between discrete states alongside phylogenies reconstructed using the Bayesian approaches integrated in BEAST. However, it requires manual BEAST XML files manipulation to work properly, which can make such analyses hard to perform.
 
+***
+
 2. In BEAUTi, in the "Traits" panel create a discrete trait by guessing the trait from fasta headers or importing data from a file.
 
 ![image](https://github.com/user-attachments/assets/9c542a78-430f-464c-a3e0-cbc6ef2777e1)
+
+***
 
 3. In the "Sites" panel, select a symmetric or an asymmetric model depending on your trait (transitions between discrete states in only one direction or in both direction). `Infer social network with BSSVS` can be selected to compute Bayes Factors (see the part below, it is recommended to tick it).
 
 ![image](https://github.com/user-attachments/assets/e3c24215-4e11-421b-926e-5ffc02834aa6)
 
+***
+
 4. In the "States" panel, select the trait partition and click on "Reconstruct state change counts".
 
 ![image](https://github.com/user-attachments/assets/ee0f87b4-90a1-4032-a969-ccbc3576db53)
 
-5. Proceed with the rest of the XML configuration as usual.
+***
+
+5. Proceed with the rest of the XML configuration as usual. A more comprehensive guide is available in this chapter of the training: https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/I)-Model-selection-XMLs-creation-using-BEAUTi
+
+***
 
 6. Once the XML is produced by BEAUTi, open the XML file with any text editor and head to the part of the XML displaying `	<!-- Likelihood for tree given discrete trait data`. Select the entire text up to `<!-- END Discrete Traits Model                                               -->` and replace the text by the text below. To train yourself, you can download the test.xml file from here: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/test.xml. The edited XML can be saved and run using BEAST.
 
@@ -205,26 +221,39 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20S
 	<!-- END Discrete Traits Model                                               -->
 ```
 
+***
+
 7. The only way to produce the adequate text automaticaly is currently to use a Rscript that is stored here: https://github.com/gtrichard/beast_tools/blob/main/make_markov_jumps_xml.R. By changing the parameters it will generate the equivalent of the XML text above for your own dataset. If you have any question regarding it, you can post a github issue in this repository.
 
+***
+
 8. Once the BEAST run is complete, a log.txt file will be obtained, such as the following one, which can be opened with Tracer: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20discrete%20results/H1avN2_Regions_HA_srd06_sc_cs_asym_mj_50m.log.txt
+
+***
 
 9. The Markov Jumps "from" the different states can be checked. This represents how frequently the virus transitionned from a given trait value to all the other (here, from which county the virus came the most).
 
 ![HA_Markov_jumps_from](https://github.com/user-attachments/assets/2a1c828f-c7e3-4853-8518-681d10716858)
 
+***
+
 10. The Markov Jumps "to" the different states can be checked. This represents how frequently the virus transitionned to a given trait value from all the other (here, to which county the virus went the most).
 
 ![HA_Markov_jumps_to](https://github.com/user-attachments/assets/9e1eea14-3cc4-496a-a4f0-5f1c000cfcd3)
+
+***
 
 11. The entire "from to" section can be copy pasted from Tracer to a text file that can then be manipulated with R, Python or Excel to make a heatmap of the Markov Jumps counts. 
 
 ![beast_markov_jumps_from_to_save](https://github.com/user-attachments/assets/528d002c-bce8-4179-a065-30f53ef24ca7)
 
+***
+
 12. This R script can be used to read the Tracer output to a text file directly to make such heatmaps: https://github.com/gtrichard/beast_tools/blob/main/markov_jumps_plotter.R
 
 ![image](https://github.com/user-attachments/assets/fc7385da-70d8-4dc8-84ee-f8aac75248e0)
 
+***
 
 ## Markov Rewards
 
