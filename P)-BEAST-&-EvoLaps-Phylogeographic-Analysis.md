@@ -26,6 +26,8 @@ This part of the training assumes that you already know how to use BEAUti to gen
 
 4. Run the XML with BEAST.
 
+## Tracer & TreeAnnotator
+
 5. Once the BEAST runs are finished, verify that the chosen model is adequate with Tracer by openning the .log.txt file, note how many trees must be discarded to keep the converging part of the combined wiggle, open TreeAnnotator, select the .trees.txt file and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
 
 https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20result%20example/H1avN2_France_2020-2022.HA.mafft_sc_cs_cauchy_50m.mcctree.txt. 
