@@ -53,7 +53,9 @@ In this example, trace files 3 and 4 have a value closer to zero than trace file
 |H1avN2_HA_srd06_ur_cs_50m|-6505.646785619718|-6505.646785619718|
 |H1avN2_HA_srd06_ur_skyride_50m|-6518.71854038896|-6522.108173115917|
 
-The traces with the PS and SS MLE values closest to 0 are `H1avN2_HA_srd06_ur_cs_50m` and `H1avN2_HA_srd06_sc_cs_50m`. Both trace files used the 
+The traces with the PS and SS MLE values closest to 0 are `H1avN2_HA_srd06_ur_cs_50m` and `H1avN2_HA_srd06_sc_cs_50m`. Both trace files used the **Constant size** tree prior but different clock models. Looking at the Bayes Factors between these two traces, they are **9.4** and **12.4** for the PS and SS analyses, respectively in favour of the **Uncorrelated Relaxed Clock with the Constant Size tree prior** which should then be taken forward.
+
+**NOTE:** If you are comparing Symmetric and Assymmetric models for discrete traits this can be done in the same way described above.
 
 
 
