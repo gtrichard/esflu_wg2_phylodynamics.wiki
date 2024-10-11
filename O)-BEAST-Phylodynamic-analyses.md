@@ -1,4 +1,4 @@
-## GMRF Skyride population simulation
+## GMRF Skyride population reconstruction
 
 1. Use BEAUTi to generate BEAST XMLs and select the `Coalescent: GMRF Bayesian Skyride` model then run said XML with BEAST (this is an example, no need to do it).
 
