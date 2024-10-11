@@ -40,7 +40,7 @@ In this example, trace files 3 and 4 have a value closer to zero than trace file
 
 ![Tracer_7](https://github.com/user-attachments/assets/e65ffe7c-6ed1-4da1-ac79-c700d9730dc5)
 
-8. Due to the way that Tracer calculates the likelihood values from the log files, there can be errors. **It is best practice to assess the models using the outputs of the MLE analysis stored in the ***.mle.result.txt** file. Open this file and you will see the values for the **path-sampling (PS)** MLE analysis and then the **stepping-stone sampling (SS)** MLE analysis, with the final value for each denoted on a separate line.
+8. Due to the way that Tracer calculates the likelihood values from the log files, there can be errors. **It is best practice to assess the models using the outputs of the MLE analysis stored in the *.mle.result.txt file**. Open this file and you will see the values for the **path-sampling (PS)** MLE analysis and then the **stepping-stone sampling (SS)** MLE analysis, with the final value for each denoted on a separate line.
 
 ![MLE_check](https://github.com/user-attachments/assets/c1074171-4ab6-4177-ab63-ed16e6a06869)
 
