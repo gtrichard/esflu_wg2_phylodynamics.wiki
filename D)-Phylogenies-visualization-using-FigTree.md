@@ -1,12 +1,12 @@
 ## Setting tree’s root
 
-The "Trees" option on the sidebar menu allows the user to Root tree (according to user selection or midpoint rooting), order nodes (increasing or decreasing), and Transform branches (equal branch lengths, proportional branch lengths, and cladogram).
+The "Trees" option on the sidebar menu allows the user to root tree (according to user selection or midpoint rooting), order nodes (increasing or decreasing), and transform branches (equal branch lengths, proportional branch lengths, and cladogram).
 
 ![image](https://github.com/user-attachments/assets/cdf8b8a3-d1a8-4786-91f4-ae935e7e68e8)
 
 ## Changing nodes labels
 
-On the sidebar menu the "Node Labels" option allows the user to Display internal node labels such as Node ages and Branch times. To visualize bootstrap values, from the drop and down menu, choose the option “labels”.
+On the sidebar menu the "Node Labels" option allows the user to display internal node labels such as node ages and branch times. To visualize bootstrap values, from the drop and down menu, choose the option “labels”.
 ![image](https://github.com/user-attachments/assets/597dd211-3c73-4a7f-9087-f674c066c3f0)
 
 ## Changing colors thanks to text search
