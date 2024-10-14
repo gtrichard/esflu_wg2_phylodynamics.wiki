@@ -47,7 +47,7 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
 **Day 1 - Wednesday 16/10/2024**
   * 9h00 - 13h00:
     - Welcome everyone! Short roundtable to know each other a bit better.
-    - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/Viruses-evolution-and-how-to-study-it-using-Phylogenetics)
+    - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/0%29-Principles-of-virus-phylogenetics)
     - [Training school dataset presentation.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/1%29-Training-data-set-presentation)
     - [Fasta files manipulation and cleaing using AliView.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/A%29-FASTA-file-manipulation-and-cleaning)
 
