@@ -11,10 +11,13 @@ The sidebar menu Node Labels allows the user to Display internal node labels
 
 ## Changing colors thanks to text search
 
-Choose the 'Taxa' option from the top menu (if you want to color a node or a clade, select the respective options). You can now directly select the taxa of interest and color it using the 'Colour' icon. By using the 'Find' tool, you can simultaneously select all taxa that contain a specific word or number and color them at once
+Choose the 'Taxa' option from the top menu (if you want to color a node or a clade, select the respective options). You can now directly select the taxon of interest and color it using the 'Colour' icon. By using the 'Find' tool, you can simultaneously select all taxa that contain a specific word or number and color them at once
 
-![image](https://github.com/user-attachments/assets/fede8dbf-d4cc-4587-9d81-3470e9d1346e)
+![image](https://github.com/user-attachments/assets/157ba62e-323d-4cce-a4a0-4f8a17d3fc4d)
 
+![image](https://github.com/user-attachments/assets/566ff4b0-b5ce-4230-8aad-15ea05fe8dcf)
+
+## Collapse nodes
 
 ## Saving the FigTree instance to complete your modification of the tree later
 
