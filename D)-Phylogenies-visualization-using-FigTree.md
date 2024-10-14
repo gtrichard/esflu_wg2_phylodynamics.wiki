@@ -21,7 +21,8 @@ Choose the "Taxa" option from the top menu (if you want to color a node or a cla
 
 Select the "Node" option from the top menu, then select the node of interest. Next, use the "Collapse" option. Choose the "Annotate" option to label the collapsed node.
 
-![image](https://github.com/user-attachments/assets/e25534c9-e6c2-4f48-8191-6c813c204a1b)
+![image](https://github.com/user-attachments/assets/0d4b4a83-cb2f-4b36-99bb-ff48f2fb0689)
+
 
 ![image](https://github.com/user-attachments/assets/17b2fcfc-dd52-455e-94ae-6bfdea6daba5)
 
