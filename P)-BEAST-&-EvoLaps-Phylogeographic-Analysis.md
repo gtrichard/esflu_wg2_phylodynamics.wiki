@@ -63,13 +63,13 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20c
 
 ***
 
-10. Start analysing the phylogeographic data using the different panels (Paths, Transitions...). The Paths panel can be configured to show the phylogenetic links between the samples locations, and color these links depending on the time.
+10. Start analysing the phylogeographic data using the different panels (Paths, Transitions...). The Paths panel can be configured to show the phylogenetic links between the samples locations, and color these links depending on the time. Specific cases can be investigated by clicking the map or the phylogenetic tree.
 
 ![image](https://github.com/user-attachments/assets/ce0e3337-757e-467b-82df-8f40b4a46674)
 
 ***
 
-11. The transitions panel can be used to display a video of the virus spread across time and space. Specific cases can be investigated by clicking the map or the phylogenetic tree.
+11. The transitions panel can be used to display a video of the virus spread across time and space.
 
 ![evolaps_transitions](https://github.com/user-attachments/assets/999cb2a8-7334-44cd-a99f-2d9428f3100e)
 
