@@ -27,8 +27,8 @@ Select the "Node" option from the top menu, then select the node of interest. Ne
 
 ![image](https://github.com/user-attachments/assets/6926fe07-4e4f-4c51-8bb6-66f86e006afa)
 
+![image](https://github.com/user-attachments/assets/aeabdfd9-7403-4276-b169-5d21840a3ec5)
 
-![image](https://github.com/user-attachments/assets/6a31f583-4827-450d-98b9-1a581928ea4e)
 
 ## Saving the FigTree instance to complete your modification of the tree later and Exporting the tree as PDF
 
