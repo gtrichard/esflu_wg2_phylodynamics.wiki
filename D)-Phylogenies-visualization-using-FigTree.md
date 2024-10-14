@@ -34,7 +34,7 @@ Select the "Node" option from the top menu, then select the node of interest. Ne
 
 To save the file, choose "File" from the drop-down menu and select the "Save As" option. In the same menu, you can find the "Export as PDF" option
 
-![image](https://github.com/user-attachments/assets/edf2cbfd-8f70-4a5e-91eb-cd78a6ad2403)
+![image](https://github.com/user-attachments/assets/b8eec27e-03fa-4664-8180-8a9578cbbab9)
 
 
 ## Changing scales
