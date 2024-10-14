@@ -1,6 +1,6 @@
 ## Setting tree’s root
 
-The "Trees option" on the sidebar menu allows the user to Root tree (according to user selection or midpoint rooting), Order nodes (increasing or decreasing), and Transform branches (equal branch lengths, proportional branch lengths, and cladogram).
+The "Trees" option on the sidebar menu allows the user to Root tree (according to user selection or midpoint rooting), Order nodes (increasing or decreasing), and Transform branches (equal branch lengths, proportional branch lengths, and cladogram).
 
 ![image](https://github.com/user-attachments/assets/cdf8b8a3-d1a8-4786-91f4-ae935e7e68e8)
 
