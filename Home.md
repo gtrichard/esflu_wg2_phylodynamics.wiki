@@ -79,5 +79,5 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
 
   * 14h00 - 16h00:
     - [Phylodynamic analyses with BEAST: Bayes Factors](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/N%29-BEAST-Phylodynamic-analyses#bayes-factors)
-    - [Visualisation of the spatiotemporal relationships using EvoLaps server.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/O%29-BEAST-&-EvoLaps-Phylogeographic-Analysis)
+    - [BEAST and Evolaps: phylogeographic analyses](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/O%29-BEAST-&-EvoLaps-Phylogeographic-Analysis)
     - Closing remarks and open discussions about the training.
