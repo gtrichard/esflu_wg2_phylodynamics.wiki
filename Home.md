@@ -23,24 +23,6 @@ Make sure you install the following tools and that they are working on the compu
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer_v1.7.2.tgz
 
-## Travelling to the training school
-
-The training will take place at IZSLER headquarters at [Via Cremona, 284, 25124 Brescia BS, Italy](https://maps.app.goo.gl/qRuAxGfiWR9MBQdQ9). The Course will be in "aule Formazione-AULA C" (Room C). Here is a detailled plan to reach the entrance:
-
-PDF: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/ff0cbd8ae316c77a8eae7fc48b1a0fe705576a80/How_to_reach_the_training_school.pdf
-
-![image](https://github.com/user-attachments/assets/c771ed95-0f7d-45da-bf25-1cc35c2762fe)
-
-The easiest to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia city center. There's a connection available every hour: https://autostradale.it/?lang=en-GB
-
-## Accommodation
-
-The hotels nearest to the IZSLER headquarters are the following and will allow you to reach the IZSLER headquarters by foot:
-- Hotel Paul VI Center: https://booking.paolovi.it/premium/index.html?id_stile=18912&tst_prntz=si&headvar=ok&lingua_int=eng&id_albergo=24842&dc=4912
-- B&B Hotel Brescia: https://www.hotel-bb.com/en/hotel/brescia
-- Novotel Brescia 2: https://all.accor.com/hotel/A0Z4/index.en.shtml
-
-The daily allowance should be around 201€ per day, according to the COST 2022 rates. You will be reimbursed by the COST after the training school end
 
 ## Program
 
@@ -81,3 +63,49 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
     - [Phylodynamic analyses with BEAST: Bayes Factors](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/N%29-BEAST-Phylodynamic-analyses#bayes-factors)
     - [BEAST and Evolaps: phylogeographic analyses](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/O%29-BEAST-&-EvoLaps-Phylogeographic-Analysis)
     - Closing remarks and open discussions about the training.
+
+
+## Travelling to the training school
+
+The training will take place at IZSLER headquarters at [Via Cremona, 284, 25124 Brescia BS, Italy](https://maps.app.goo.gl/qRuAxGfiWR9MBQdQ9). The Course will be in "aule Formazione-AULA C" (Room C). Here is a detailled plan to reach the entrance:
+
+PDF: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/ff0cbd8ae316c77a8eae7fc48b1a0fe705576a80/How_to_reach_the_training_school.pdf
+
+![image](https://github.com/user-attachments/assets/c771ed95-0f7d-45da-bf25-1cc35c2762fe)
+
+The easiest to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia city center. There's a connection available every hour: https://autostradale.it/?lang=en-GB
+
+## Accommodation
+
+The hotels nearest to the IZSLER headquarters are the following and will allow you to reach the IZSLER headquarters by foot:
+- Hotel Paul VI Center: https://booking.paolovi.it/premium/index.html?id_stile=18912&tst_prntz=si&headvar=ok&lingua_int=eng&id_albergo=24842&dc=4912
+- B&B Hotel Brescia: https://www.hotel-bb.com/en/hotel/brescia
+- Novotel Brescia 2: https://all.accor.com/hotel/A0Z4/index.en.shtml
+
+The daily allowance should be around 201€ per day, according to the COST 2022 rates. You will be reimbursed by the COST after the training school end
+
+
+## Authors
+
+Gautier Richard [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0003-3663-4569) <sup>1</sup>, Alexander M. P. Byrne [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-7448-8200) <sup>2</sup>, Lara Cavicchio [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-6464-5065) <sup>3</sup>, Alice Fusaro [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-7448-8200) <sup>3</sup>.
+
+1: ANSES Ploufragan‑Plouzané‑Niort Laboratory (ANSES-PPN), Swine Virology Immunology Unit, Ploufragan, France.
+
+2: Worldwide Influenza Centre, The Francis Crick Institute, London, United Kingdom.
+
+3: Istituto Zooprofilattico Sperimentale delle Venezie (IZSVe), Viral Genomics and Transcriptomics, Padova, Italy.
+
+## Local Organizers
+
+Chiara Chiapponi [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0001-8808-4680) <sup>4</sup>.
+
+4: Istituto Zooprofilattico Sperimentale della Lombardia ed Emilia Romagna, Brescia, Italy.
+
+
+## Funding
+
+ESFLU COST Action (CA21132):
+- https://www.cost.eu/actions/CA21132/
+- https://swineflu.eu/
+
+![image](https://github.com/user-attachments/assets/9c0940c7-1cfe-4894-b798-75d4cee3aec8) ![image](https://github.com/user-attachments/assets/402c4df1-efbc-46bb-bc69-429a82c48fef)
