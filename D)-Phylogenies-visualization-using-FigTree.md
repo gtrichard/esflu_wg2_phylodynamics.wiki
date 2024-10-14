@@ -19,10 +19,19 @@ Choose the 'Taxa' option from the top menu (if you want to color a node or a cla
 
 ## Collapse nodes
 
-## Saving the FigTree instance to complete your modification of the tree later
+Select the 'Node' option from the top menu, then select the node of interest. Next, use the 'Collapse' option. Choose the Annotate option to label the collapsed node.
 
+![image](https://github.com/user-attachments/assets/e25534c9-e6c2-4f48-8191-6c813c204a1b)
 
-## Exporting the tree as PDF
+![image](https://github.com/user-attachments/assets/17b2fcfc-dd52-455e-94ae-6bfdea6daba5)
+
+![image](https://github.com/user-attachments/assets/6a31f583-4827-450d-98b9-1a581928ea4e)
+
+## Saving the FigTree instance to complete your modification of the tree later and Exporting the tree as PDF
+
+To save the file, choose 'File' from the drop-down menu and select the 'Save As' option. In the same menu, you can find the 'Export as PDF' option
+
+![image](https://github.com/user-attachments/assets/edf2cbfd-8f70-4a5e-91eb-cd78a6ad2403)
 
 
 ## Changing scales
