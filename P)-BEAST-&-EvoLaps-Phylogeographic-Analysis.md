@@ -30,11 +30,11 @@ This part of the training assumes that you already know how to use BEAUti to gen
 
 5. Once the BEAST runs are finished, verify that the chosen model is adequate with Tracer by openning the .log.txt file, note how many trees must be discarded to keep the converging part of the combined wiggle, open TreeAnnotator, select the .trees.txt file and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
 
-https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20result%20example/H1avN2_France_2020-2022.HA.mafft_sc_cs_cauchy_50m.mcctree.txt. 
+https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20results/H1avN2_France_2020-2022.HA.mafft.cauchy_50m.mcctree.txt
 
 ![treeannotator](https://github.com/user-attachments/assets/aab28640-fe4a-4377-8f55-855d75591f8e)
 
-**Note that in the example above, the wiggle doesn't converge enough and a more appropriate model should be found or the MCMC chain length should be longer**
+**Note that in the example above, the wiggle doesn't converge enough and the ESS is too low (although the actual data set ESS is 284), the MCMC chain length should thus be longer.**
 
 ***
 
@@ -51,11 +51,54 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20c
 
 ## EvoLaps
 
-8. Visit the EvoLaps webpage: https://www.evolaps.org/evolaps42/index.html
+8. Visit the EvoLaps webpage. It is recommended to use Google Chrome (Firefox seems to have display issues): https://www.evolaps.org/evolaps42/index.html
 
 ![image](https://github.com/user-attachments/assets/2f6c7010-acbe-4fa6-a769-f1444d33f6b1)
 
+***
+
 9. Click the top right button, load the mcctree.txt file and click the small blue arrow button.
 
-10. Start analysing the phylogeographic data using the different panels (Paths, Transitions...)
+![evolaps_loading](https://github.com/user-attachments/assets/fac0cd3a-8802-4f6c-aa5f-6e49b714cba5)
 
+***
+
+10. Start analysing the phylogeographic data using the different panels (Paths, Transitions...). The Paths panel can be configured to show the phylogenetic links between the samples locations, and color these links depending on the time.
+
+![image](https://github.com/user-attachments/assets/ce0e3337-757e-467b-82df-8f40b4a46674)
+
+***
+
+11. The transitions panel can be used to display a video of the virus spread across time and space. Specific cases can be investigated by clicking the map or the phylogenetic tree.
+
+![evolaps_transitions](https://github.com/user-attachments/assets/999cb2a8-7334-44cd-a99f-2d9428f3100e)
+
+***
+
+12. The Map panel can be used to customize the map background. Additional data can also be loaded and displayed on the map (not provided here).
+![image](https://github.com/user-attachments/assets/3cd26225-9e02-4860-83f2-68888b5ef7dd)
+
+***
+
+13. The Tree panel can be used to customise the display of the phylogenetic tree, for instance to make the tree time scaled by using the most recent sampling date.
+
+![image](https://github.com/user-attachments/assets/94754e62-52fd-4be7-8dba-ef97cf82fc49)
+
+***
+
+14. The Library panel can display the migration distance plot, which represent the phylogenetic across time and space by measuring the distance between the samples.
+
+![image](https://github.com/user-attachments/assets/d9e8a115-8e3f-4719-b65b-ed9851b785be)
+
+***
+
+15. Going back to the Transition panel, automatic clustering can be performed across time, space and phylogenetic data.
+
+
+![evolaps_clustering](https://github.com/user-attachments/assets/4bebaf2c-be27-4692-a381-70ea97b6f2f8)
+
+*** 
+
+16. Integrative and interactive phylogeographic visualisations can be obtained.
+
+![image](https://github.com/user-attachments/assets/a5ca70c4-db38-4019-93f0-9510c2320385)
