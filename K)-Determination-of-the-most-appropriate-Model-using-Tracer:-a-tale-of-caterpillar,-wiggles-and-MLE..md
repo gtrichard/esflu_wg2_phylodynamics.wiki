@@ -18,6 +18,8 @@ Initially, you will be in the **Estimates** tab where you can see different summ
 
 ![Tracer_3](https://github.com/user-attachments/assets/94e17a48-0109-4682-85e9-1c07d7fae018)
 
+If you see a trace that keeps on increasing throughout the run, this would suggest that the analysis has not converged and longer runs are required.
+
 # Check the trace statistics
 
 4. On the left-hand side of the Tracer window there is a box containing the summary statistics of the different variable traces produced by the analysis. The different columns denote the **Statistic**, the **Mean** value of that statistic, the **Effective Sampling Size (ESS)** which is a measure of the number of states sampled and the statistic **Type**. The ESS column is particularly important and the values should be **greater than 200**. When the ESS value for a statistic is less than 100 the font colour will be red, and ESS values of 100-200 will have an orange font colour. Low ESS values will tend to have poor traces and vice versa. 
