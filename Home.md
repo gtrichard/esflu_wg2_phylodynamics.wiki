@@ -48,40 +48,36 @@ The daily allowance should be around 201€ per day, according to the COST 2022 
   * 9h00 - 13h00:
     - Welcome everyone! Short roundtable to know each other a bit better.
     - [Phylogenetics principles, theoretical part](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/Viruses-evolution-and-how-to-study-it-using-Phylogenetics)
-    - Training school dataset presentation.
-    - Fasta files: format, visualization and manipulation using AliView.
+    - [Training school dataset presentation.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/1)-Training-data-set-presentation)
+    - [Fasta files manipulation and cleaing using AliView.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/A)-FASTA-file-manipulation-and-cleaning)
 
   * 14h00 - 18h00:
-    - Sequence alignment using MAFFT webserver.
-    - Phylogenetic tree computation using IQTree webserver.
-    - Phylogenetic tree visualisation using FigTree.
-    - Advantages of ultra fast bootstraps compared to neighbour joining trees.
+    - [Sequence alignment using MAFFT webserver.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/B)-FASTA-file-alignment-with-MAFFT)
+    - [Phylogenetic tree computation using IQTree webserver.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/C)-Maximum%E2%80%90likelihood-phylogeny-with-IQ%E2%80%90TREE)
+    - [Phylogenetic tree visualisation using FigTree.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/D)-Phylogenies-visualization-using-FigTree)
+    - [Advantages of ultra fast bootstraps compared to neighbour joining trees.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/E)-NJ-vs-ML-phylogeny-reconstruction)
 
-  * Convivial evening in Brescia (details on site, possibly moved to the 17/10).
 
 **Day 2 - Thursday 17/10/2024** 
   * 9h00 - 13h00:
-    - Verifying the temporal signal of your dataset using TempEst.
-    - Time-scaled phylogenetic tree computation using TreeTime webserver.
-    - Time tree visualisation using FigTree.
+    - [Verifying the temporal signal of your dataset using TempEst.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/F)-Temporal-signal-verification-using-TempEst)
+    - [Time-scaled phylogenetic tree computation using TreeTime webserver.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/G)-Phylogeny-across-time-using-TreeTime)
 
   * 14h00 - 18h00:
-    - Phylodynamics: theoretical presentation and examples.
-    - Model selection XMLs creation using BEAUTi.
-    - Phylogenetic tree computation with Beast (mock).
-    - Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.
+    - [Phylodynamics: theoretical presentation and examples.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/H)-Phylodynamics:-theory)
+    - [Model selection XMLs creation using BEAUTi.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/I)-Model-selection-XMLs-creation-using-BEAUTi)
+    - [Phylogenetic tree computation with Beast (mock).](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/J)-Phylogenetic-tree-computation-with-BEAST-(mock))
+    - [Determination of the most appropriate Model using Tracer: a tale of caterpillar, wiggles and MLE.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/K)-Determination-of-the-most-appropriate-Model-using-Tracer:-a-tale-of-caterpillar,-wiggles-and-MLE.)
 
+  * Convivial evening in Brescia.
 
 **Day 3 - Friday 18/10/2024**
   * 9h00 - 13h00:
-    - Final run XML creation using BEAUTi (short).
-    - Phylogenetic tree computation with Beast (mock).
-    - Verification of the Beast output with Tracer (short).
-    - MCC Tree generation using TreeAnnotator. 
-    - Visualisation of the final tree in FigTree.
-    - Bayes Factors: how to verify them and what they tell you about your dataset.
+    - [MCC Tree generation using TreeAnnotator.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/L)-Combining-Analysis-Outputs-and-Computation-of-the-Maximum-Clade-Credibility-Tree)
+    - [Visualisation of the final tree in FigTree.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/M)-Timescale-BEAST-MCC-tree-visualisation-with-FigTree)
+    - [Phylodynamic analyses with BEAST: GMRF Skyride viral population reconstruction and Markov Jumps/Rewards](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/N)-BEAST-Phylodynamic-analyses)
 
   * 14h00 - 16h00:
-    - Visualisation of the spatiotemporal relationships using EvoLaps server.
-    - If time allows: Markov Jumps - how to calculate them using BEAST and how to interpret them.
+    - [Phylodynamic analyses with BEAST: Bayes Factors](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/N)-BEAST-Phylodynamic-analyses)
+    - [Visualisation of the spatiotemporal relationships using EvoLaps server.](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/O)-BEAST-&-EvoLaps-Phylogeographic-Analysis)
     - Closing remarks and open discussions about the training.
