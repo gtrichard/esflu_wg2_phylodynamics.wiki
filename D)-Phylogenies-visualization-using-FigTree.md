@@ -36,6 +36,3 @@ To save the file, choose "File" from the drop-down menu and select the "Save As"
 
 ![image](https://github.com/user-attachments/assets/b8eec27e-03fa-4664-8180-8a9578cbbab9)
 
-
-## Changing scales
-
