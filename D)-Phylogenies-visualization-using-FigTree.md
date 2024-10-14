@@ -6,6 +6,7 @@ The "Trees" option on the sidebar menu allows the user to root tree (accordi
 
 ## Changing nodes labels
 
+
 On the sidebar menu the "Node Labels" option allows the user to display internal node labels such as node ages and branch times. To visualize bootstrap values, from the drop and down menu, choose the option “labels”.
 ![image](https://github.com/user-attachments/assets/597dd211-3c73-4a7f-9087-f674c066c3f0)
 
