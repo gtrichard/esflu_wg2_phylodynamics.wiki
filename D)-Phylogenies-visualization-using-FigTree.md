@@ -25,7 +25,8 @@ Select the "Node" option from the top menu, then select the node of interest. Ne
 ![image](https://github.com/user-attachments/assets/0d4b4a83-cb2f-4b36-99bb-ff48f2fb0689)
 
 
-![image](https://github.com/user-attachments/assets/17b2fcfc-dd52-455e-94ae-6bfdea6daba5)
+![image](https://github.com/user-attachments/assets/6926fe07-4e4f-4c51-8bb6-66f86e006afa)
+
 
 ![image](https://github.com/user-attachments/assets/6a31f583-4827-450d-98b9-1a581928ea4e)
 
