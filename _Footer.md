@@ -11,7 +11,7 @@ To insert a time scale, select the "Scale Axis" option in the sidebar menu and s
 
 # Visualize the results obtained in the discrete phylogeographic analysis. 
 
-In the "appearance" option colour by the trait used to perform the analysis (in this case Regions). With the legend option in the side menu you can insert the legend
+In the "Appearance" section, you can color the elements based on the trait used for the analysis (in this case, Regions). To add a legend, use the "Legend" option available in the side menu.
 
 ![image](https://github.com/user-attachments/assets/2e8787af-0fc2-40ef-8653-5e6325b88ac4)
 ![image](https://github.com/user-attachments/assets/9fb3b258-192e-44a0-a6e5-e7bd0e311f0e)
