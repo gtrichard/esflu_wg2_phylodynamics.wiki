@@ -16,6 +16,9 @@ In the "Appearance" section, you can color the elements based on the trait used 
 ![image](https://github.com/user-attachments/assets/2e8787af-0fc2-40ef-8653-5e6325b88ac4)
 ![image](https://github.com/user-attachments/assets/9fb3b258-192e-44a0-a6e5-e7bd0e311f0e)
 
-#Visualizing common ancestor
+# Visualizing common ancestor
+
+Setting the node age you can visualize the date of the common ancestor at each node.
+
 ![image](https://github.com/user-attachments/assets/561dbc9d-cd26-4f8a-bff1-f5665f947c76)
 
