@@ -24,3 +24,5 @@ For discrete phylodynamic analyses, the county in which the farms are located is
 
 
 For continuous phyleographic analyses, fake jittered locations are provided for each sample.
+
+The sequences and the various metadata are available in this github repository. All the data can be downloaded using the following link: https://github.com/gtrichard/esflu_wg2_phylodynamics/archive/refs/heads/main.zip
