@@ -39,3 +39,10 @@ It is better to run BEAST through the command line on HPCs. This can be done usi
 
 beast -beagle -beagle_CPU -beagle_SSE -threads 4 -overwrite ${1} >$(basename ${1} .xml).clusterlog 2>$(basename ${1} .xml).clustererr
 ```
+
+
+You can store such code in the `launch_beast.sh` file, and launch a BEAUti XML with the following command line:
+```
+sbatch --mincpus 4 --mem-per-cpu 2Gb --constraint avx2 launch_beast.sh my_beauti_xml_file.xml
+```
+
