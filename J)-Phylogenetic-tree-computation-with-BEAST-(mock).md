@@ -35,5 +35,5 @@ It is better to run BEAST through the command line on HPCs. This can be done usi
 #!/bin/bash
 #SBATCH --constraint=avx2
 
-beast -beagle -beagle_CPU -beagle_SSE -threads 12 -overwrite ${1} >$(basename ${1} .xml).clusterlog 2>$(basename ${1} .xml).clustererr
+beast -beagle -beagle_CPU -beagle_SSE -threads 4 -overwrite ${1} >$(basename ${1} .xml).clusterlog 2>$(basename ${1} .xml).clustererr
 ```
