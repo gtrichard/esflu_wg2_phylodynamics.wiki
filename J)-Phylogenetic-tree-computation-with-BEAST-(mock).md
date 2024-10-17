@@ -31,6 +31,8 @@ In this part, we will set up BEAST to run the XML files created in the previous 
 
 It is better to run BEAST through the command line on HPCs. This can be done using the following shell script:
 
+
+`launch_beast.sh`
 ```
 #!/bin/bash
 #SBATCH --constraint=avx2
