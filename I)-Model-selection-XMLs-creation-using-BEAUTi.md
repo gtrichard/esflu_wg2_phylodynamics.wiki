@@ -6,7 +6,7 @@ In this part, we will use BEAUTi to make XML files that will be run in BEAST to 
 
 ![BEAUTi_open](https://github.com/user-attachments/assets/48e4780c-ed2a-46e0-bfe6-c6d2321c796a)
 
-2. Drag-and-drop the fasta file containing the aligned sequences into the BEAUTi window. Alternatively, use File --> Open and select the fasta file. For this example, the file `dataset/FASTA aligned/H1avN2_France_2020-2022.HA.mafft.fasta` has been used. The fasta file will then be listed under the **Partitions** tab, and you can see the filename, the number of taxa and sites as well as the data type.
+2. Drag-and-drop the fasta file containing the aligned sequences into the BEAUTi window. Alternatively, use File --> Open and select the fasta file. For this example, the file [`dataset/FASTA aligned/H1avN2_France_2020-2022.HA.mafft.fasta`](https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta) has been used. The fasta file will then be listed under the **Partitions** tab, and you can see the filename, the number of taxa and sites as well as the data type.
 
 ![BEAUti_load_alignment](https://github.com/user-attachments/assets/1d197ce9-4d99-4f2a-947d-ef0d4edd9f2f)
 
