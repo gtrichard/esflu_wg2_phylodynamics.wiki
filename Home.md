@@ -8,6 +8,7 @@ Make sure you install the following tools and that they are working on the compu
    * Beast: https://beast.community/install_on_windows
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=2
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer.v1.7.2.zip
+   * BEAGLE: https://github.com/beagle-dev/beagle-lib/wiki/WindowsInstallInstructions
 
 * Mac:
    * AliView (sequence alignment viewer and editor): https://ormbunkar.se/aliview/downloads/mac/AliView-1.28-app.zip
@@ -15,6 +16,7 @@ Make sure you install the following tools and that they are working on the compu
    * Beast: https://beast.community/install_on_mac
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=1
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer.v1.7.2.dmg
+   * BEAGLE: https://github.com/beagle-dev/beagle-lib/wiki/MacInstallInstructions
 
 * Linux: 
    * AliView (sequence alignment viewer and editor): https://ormbunkar.se/aliview/downloads/linux/linux-version-1.28/
@@ -22,6 +24,7 @@ Make sure you install the following tools and that they are working on the compu
    * Beast: https://beast.community/install_on_unix
    * TempEst: http://tree.bio.ed.ac.uk/download.html?name=tempest&id=102&num=3
    * Tracer: https://github.com/beast-dev/tracer/releases/download/v1.7.2/Tracer_v1.7.2.tgz
+   * BEAGLE: https://github.com/beagle-dev/beagle-lib/wiki/LinuxInstallInstructions
 
 
 ## Program
