@@ -1,5 +1,7 @@
+## PARNAS
 
-It can be useful to downsample fasta files / phylogenies, for instance when analyzing Human influenza datasets, while keeping the phylogeny topology. Here's an example coming for the PARNAS tool:
+
+It can be useful to downsample fasta files / phylogenies, for instance when analyzing Human influenza datasets, while keeping the phylogeny topology. Here's an example coming for the PARNAS tool: https://github.com/flu-crew/parnas
 
 ![image](https://github.com/user-attachments/assets/dc8e057f-d9fd-4dfa-8ed0-613fa2d0ead4)
 
