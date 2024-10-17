@@ -27,3 +27,13 @@ In this part, we will set up BEAST to run the XML files created in the previous 
 * ***.mle.log.txt** this file won't be generated immediately but will start after the initial BEAST analysis is completed and one the MLE analysis has started. Like with the *.log.txt file, this file contains the computations performed as part of the MLE analysis.
 * ***.mle.log.result.txt** similar to the *.mle.log.txt file, won't be produced immediately and is only produced once the MLE analysis is finished.
 
+# Launching BEAST through the command line
+
+It is better to run BEAST through the command line on HPCs. This can be done using the following shell script:
+
+```
+#!/bin/bash
+#SBATCH --constraint=avx2
+
+beast -beagle -beagle_CPU -beagle_SSE -threads 12 -overwrite ${1} >$(basename ${1} .xml).clusterlog 2>$(basename ${1} .xml).clustererr
+```
