@@ -1,6 +1,6 @@
 Once you have generated the BEAST output files, we need to combine them and remove the burnin using the **LogCombiner** tool before we compute the Maximum Clade Credibility (MCC) us **TreeAnnotator**.
 
-- tree file generated at the end: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_cs_50m_run2.trees.txt
+- BEAST trees file (necessary for the MCC tree computation): https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_cs_50m_run2.trees.txt
 
 # _[Optional]_ Combine output files using LogCombiner
 
