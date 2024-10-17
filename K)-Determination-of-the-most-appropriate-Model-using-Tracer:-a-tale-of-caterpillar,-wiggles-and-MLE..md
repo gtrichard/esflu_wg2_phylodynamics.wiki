@@ -5,6 +5,10 @@ Once BEAST is running or after it has finished, it's possible to check on how th
 - https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_cs_50m.log.txt
 - https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_skyride_50m.log.txt
 
+- https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_sc_cs_50m.mle.result.log.txt
+- https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_sc_skyride_50m.mle.result.log.txt
+- https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_cs_50m.mle.result.log.txt
+- https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20model%20selection/H1avN2_HA_srd06_ur_skyride_50m.mle.result.log.txt
 
 # Load the log files into Tracer
 
