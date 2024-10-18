@@ -3,6 +3,10 @@ This part of the training assumes that you already know how to use BEAUti to gen
 
 ## Making the XML file with BEAUti
 
+0. Necessary files:
+
+- FASTA file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/FASTA%20timescale/H1avN2_France_2020-2022.HA.mafft.fasta
+- lattitude longitude metadata file: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20results/jittered_headers_lat_lon.txt
 
 1. Open BEAUti. Import the fasta file, set the tips date, create two new traits (one for the lattitude and one for the longitude). Select the two traits by holding the `Shift` key and create a new partition from these two traits.
 
@@ -24,11 +28,11 @@ This part of the training assumes that you already know how to use BEAUti to gen
 
 ## BEAST
 
-4. Run the XML with BEAST.
+4. Run the XML with BEAST through the BEAST interface or through command-line.
 
 ## Tracer & TreeAnnotator
 
-5. Once the BEAST runs are finished, verify that the chosen model is adequate with Tracer by openning the .log.txt file, note how many trees must be discarded to keep the converging part of the combined wiggle, open TreeAnnotator, select the .trees.txt file and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
+5. Once the BEAST runs are finished, verify that the chosen model is adequate with Tracer by openning the .log.txt file and thanks to the MLE analyses likelihood values. In Tracer, note how many trees must be discarded to keep the converging part of the joint trace, open TreeAnnotator, select the .trees.txt file and generate the MCC tree. You can download an example continuous analysis resulting mcc tree here: 
 
 https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20continuous%20results/H1avN2_France_2020-2022.HA.mafft.cauchy_50m.mcctree.txt
 
@@ -86,7 +90,7 @@ https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/main/dataset/BEAST%20c
 
 ***
 
-14. The Library panel can display the migration distance plot, which represent the phylogenetic across time and space by measuring the distance between the samples.
+14. The Library panel can display the migration distance plot, which represent the phylogeny across time (X) and space (Y) by measuring the spatial distance between the phylogenetic nodes.
 
 ![image](https://github.com/user-attachments/assets/d9e8a115-8e3f-4719-b65b-ed9851b785be)
 
