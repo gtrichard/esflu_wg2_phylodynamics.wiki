@@ -23,3 +23,7 @@ augur export v2 --tree HA.ns_tt.nwk --metadata metadata.tsv --node-data HA.ns.no
 ```
 
 That assuming the files from the following folder from the git: WIP
+
+## Results visualisation
+
+The easiest to check the Nextstrain output is to drag and drop the final json file `swIAV-H1av-France-2019-2022_HA.json` on the auspice webpage: https://auspice.us/
