@@ -103,7 +103,7 @@ However, here the **farm type** abbreviation (e.g., NE, NPS) and **compartment n
 
 ![BEAUTi_add_traits_5](https://github.com/user-attachments/assets/97871877-f8e5-4295-9feb-8af5533dfa3f)
 
-19. _[Optional - Discrete Trait Analysis]_ For discrete traits you then have to set the appropriate **site and clock models**. Click on the **Sites** tab, and then in the left-hand panel select **compartment_number**. You will see that the option available have changed. For discrete traits, the **Discrete Trait Substitution Model** can either be **Symmetric**, whereby the transitions between two states can be reversible, or **Assymetric**, where the transition can only go in one direction. Both models should be tested for each discrete trait you wish to analyse. Also, check the box to **Infer social network with BSSVS**. 
+19. _[Optional - Discrete Trait Analysis]_ For discrete traits you then have to set the appropriate **site and clock models**. Click on the **Sites** tab, and then in the left-hand panel select **compartment_number**. You will see that the option available have changed. For discrete traits, the **Discrete Trait Substitution Model** can either be **Symmetric**, whereby the transitions between two states only go in one direction, or **Assymetric**, where the transition can occur in both directions independently. As a general rule of thumb, the Symmetric models must be avoided, especially when considering Bayes Factors, as only Bayes Factors for one direction will be computed, based on the alphabetical order of the levels within the discrete trait. Also, check the box to **Infer social network with BSSVS**. 
 
 ![BEAUTi_add_traits_6](https://github.com/user-attachments/assets/90047e09-24d1-4529-93a4-19322bc65b58)
 
