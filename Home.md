@@ -1,7 +1,3 @@
-## RESTAURANT
-
-https://www.osteria-ostesobrio.it/ , https://www.google.com/maps/dir/?api=1&destination=45.539673,%2010.221002
-
 ## Prior to the start of the Training School:
 
 Make sure you install the following tools and that they are working on the computer you will bring to the training school:
