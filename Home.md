@@ -67,27 +67,6 @@ Make sure you install the following tools and that they are working on the compu
     - [BEAST and Evolaps: phylogeographic analyses](https://github.com/gtrichard/esflu_wg2_phylodynamics/wiki/O%29-BEAST-&-EvoLaps-Phylogeographic-Analysis)
     - Closing remarks and open discussions about the training.
 
-
-## Travelling to the training school
-
-The training will take place at IZSLER headquarters at [Via Cremona, 284, 25124 Brescia BS, Italy](https://maps.app.goo.gl/qRuAxGfiWR9MBQdQ9). The Course will be in "aule Formazione-AULA C" (Room C). Here is a detailled plan to reach the entrance:
-
-PDF: https://github.com/gtrichard/esflu_wg2_phylodynamics/blob/ff0cbd8ae316c77a8eae7fc48b1a0fe705576a80/How_to_reach_the_training_school.pdf
-
-![image](https://github.com/user-attachments/assets/c771ed95-0f7d-45da-bf25-1cc35c2762fe)
-
-The easiest to reach Brescia is to take a flight to BGY (Bergame Airport) and then the Autostradale 150 (1h, 12€) from the airport directly to Brescia city center. There's a connection available every hour: https://autostradale.it/?lang=en-GB
-
-## Accommodation
-
-The hotels nearest to the IZSLER headquarters are the following and will allow you to reach the IZSLER headquarters by foot:
-- Hotel Paul VI Center: https://booking.paolovi.it/premium/index.html?id_stile=18912&tst_prntz=si&headvar=ok&lingua_int=eng&id_albergo=24842&dc=4912
-- B&B Hotel Brescia: https://www.hotel-bb.com/en/hotel/brescia
-- Novotel Brescia 2: https://all.accor.com/hotel/A0Z4/index.en.shtml
-
-The daily allowance should be around 201€ per day, according to the COST 2022 rates. You will be reimbursed by the COST after the training school end
-
-
 ## Authors
 
 Gautier Richard [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0003-3663-4569) <sup>1</sup>, Alexander M. P. Byrne [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-7448-8200) <sup>2</sup>, Lara Cavicchio [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-6464-5065) <sup>3</sup>, Alice Fusaro [![id](https://github.com/user-attachments/assets/74994734-59ee-4f2d-98b1-a6f18b69cc9a)](https://orcid.org/0000-0002-7448-8200) <sup>3</sup>.
